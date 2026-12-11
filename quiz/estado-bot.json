@@ -1,11 +1,41 @@
 {
  "ciclo": 1,
  "usadas": [
+  "barata",
+  "besouro",
+  "bota",
+  "cadeado",
+  "caderno",
+  "capacete",
+  "carrinho de compras",
+  "casa",
+  "casa com jardim",
+  "casa mal-assombrada",
+  "chapéu",
+  "clipe",
+  "correios",
+  "cronômetro",
   "dragão",
+  "fita de vídeo",
+  "formiga",
+  "giz de cera",
+  "gravata",
+  "hotel",
+  "joaninha",
   "leão",
+  "lixeira",
+  "microscópio",
+  "novelo",
+  "praia",
   "rinoceronte",
+  "saco de dinheiro",
+  "sacolas de compras",
+  "sofá",
+  "tachinha",
+  "teia de aranha",
   "tigre",
-  "unicórnio"
+  "unicórnio",
+  "óculos de sol"
  ],
  "shorts": [
   {
@@ -23,6 +53,102 @@
    "url": "https://youtube.com/shorts/wr2KB5sD2BU",
    "modo": "privado",
    "publica": null
+  },
+  {
+   "nombre": "q20261211-1526-1",
+   "fecha": "2026-12-11T15:43:22.000Z",
+   "tema": "casa",
+   "palabras": [
+    "Sofá",
+    "Cadeado",
+    "Casa",
+    "Novelo",
+    "Lixeira"
+   ],
+   "titulo": "¿Cómo se dice «sofá» en portugués? 🤔 Quiz de la casa #shorts",
+   "url": "https://youtube.com/shorts/2wZx_jNAE2E",
+   "modo": "programado",
+   "publica": "2026-12-11T17:00:00.000Z"
+  },
+  {
+   "nombre": "q20261211-1526-2",
+   "fecha": "2026-12-11T15:43:25.000Z",
+   "tema": "ropa",
+   "palabras": [
+    "Chapéu",
+    "Bota",
+    "Óculos de sol",
+    "Capacete",
+    "Gravata"
+   ],
+   "titulo": "¿Aciertas estas 5 palabras en portugués de Brasil? (ropa) 🇧🇷 #shorts",
+   "url": "https://youtube.com/shorts/p8PzriH6j7A",
+   "modo": "programado",
+   "publica": "2026-12-11T20:00:00.000Z"
+  },
+  {
+   "nombre": "q20261211-1526-3",
+   "fecha": "2026-12-11T15:43:28.000Z",
+   "tema": "tecnologia",
+   "palabras": [
+    "Sacolas de compras",
+    "Cronômetro",
+    "Saco de dinheiro",
+    "Carrinho de compras",
+    "Fita de vídeo"
+   ],
+   "titulo": "¿Cómo se dice «bolsas de la compra» en portugués? 🤔 Quiz de tecnología #shorts",
+   "url": "https://youtube.com/shorts/B3GpXXGv0Cw",
+   "modo": "programado",
+   "publica": "2026-12-11T23:00:00.000Z"
+  },
+  {
+   "nombre": "q20261211-1526-4",
+   "fecha": "2026-12-11T15:43:31.000Z",
+   "tema": "escuela",
+   "palabras": [
+    "Caderno",
+    "Tachinha",
+    "Microscópio",
+    "Clipe",
+    "Giz de cera"
+   ],
+   "titulo": "¿Aciertas estas 5 palabras en portugués de Brasil? (el colegio) 🇧🇷 #shorts",
+   "url": "https://youtube.com/shorts/AxF6wOOk4FI",
+   "modo": "programado",
+   "publica": "2026-12-12T01:00:00.000Z"
+  },
+  {
+   "nombre": "q20261211-1526-5",
+   "fecha": "2026-12-11T15:43:34.000Z",
+   "tema": "bichos",
+   "palabras": [
+    "Besouro",
+    "Barata",
+    "Formiga",
+    "Teia de aranha",
+    "Joaninha"
+   ],
+   "titulo": "¿Aciertas estas 5 palabras en portugués de Brasil? (bichos) 🇧🇷 #shorts",
+   "url": "https://youtube.com/shorts/_7dyZS1_yoM",
+   "modo": "programado",
+   "publica": "2026-12-12T03:00:00.000Z"
+  },
+  {
+   "nombre": "q20261211-1526-6",
+   "fecha": "2026-12-11T15:43:37.000Z",
+   "tema": "lugares",
+   "palabras": [
+    "Casa com jardim",
+    "Praia",
+    "Hotel",
+    "Correios",
+    "Casa mal-assombrada"
+   ],
+   "titulo": "¿Aciertas estas 5 palabras en portugués de Brasil? (lugares) 🇧🇷 #shorts",
+   "url": "https://youtube.com/shorts/ik2wqLHKcM4",
+   "modo": "programado",
+   "publica": "2026-12-12T14:00:00.000Z"
   }
  ]
 }
