@@ -1,1 +1,28 @@
-{"ciclo": 1, "usadas": [], "shorts": []}
+{
+ "ciclo": 1,
+ "usadas": [
+  "dragão",
+  "leão",
+  "rinoceronte",
+  "tigre",
+  "unicórnio"
+ ],
+ "shorts": [
+  {
+   "nombre": "q20261211-0410-1",
+   "fecha": "2026-12-11T04:13:47.000Z",
+   "tema": "salvajes",
+   "palabras": [
+    "Tigre",
+    "Leão",
+    "Unicórnio",
+    "Dragão",
+    "Rinoceronte"
+   ],
+   "titulo": "¿Sabes decir estos 5 animales salvajes en portugués? 🇧🇷 #shorts",
+   "url": "https://youtube.com/shorts/wr2KB5sD2BU",
+   "modo": "privado",
+   "publica": null
+  }
+ ]
+}
