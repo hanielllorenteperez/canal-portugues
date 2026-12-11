@@ -1,0 +1,7 @@
+{
+ "_nota": "APAGADA hasta que Haniel apruebe la muestra y haya permiso de YouTube. Poner true para encenderla. horas_utc = cuándo se hace público cada Short (UTC; Brasil/Argentina = -3, México = -6, España = +1). Pensado para Latinoamérica.",
+ "activa": false,
+ "por_dia": 6,
+ "modo": "programado",
+ "horas_utc": ["14:00", "17:00", "20:00", "23:00", "01:00", "03:00"]
+}
