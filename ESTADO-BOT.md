@@ -21,3 +21,8 @@ Libreta de palabras usadas: `quiz/estado-bot.json`.
 
 ### 2026-12-12 03:54 UTC · pedidos 3 · montados 3 · subida: programado · [run](https://github.com/hanielllorenteperez/canal-portugues/actions/runs/48927066641)
 - (nada subido)
+
+### 2026-12-12 07:18 UTC · pedidos 3 · montados 3 · subida: programado · [run](https://github.com/hanielllorenteperez/canal-portugues/actions/runs/48945664024)
+- ¿Aciertas estas 5 palabras en portugués de Brasil? (la granja) 🇧🇷 #shorts → https://youtube.com/shorts/IhAMJkCKQR0 (público el 2026-12-13T01:00:00.000Z UTC)
+- ¿Cómo se dice «cubo» en portugués? 🤔 Quiz de la casa #shorts → https://youtube.com/shorts/cwb3TwAAVsY (público el 2026-12-13T03:00:00.000Z UTC)
+- ¿Sabes decir estos 5 animales salvajes en portugués? 🇧🇷 #shorts → https://youtube.com/shorts/TypAuAF_p6E (público el 2026-12-13T14:00:00.000Z UTC)

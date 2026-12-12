@@ -4,9 +4,11 @@
   "alface",
   "alho",
   "alvo",
+  "balde",
   "barata",
   "besouro",
   "bota",
+  "burro",
   "cadeado",
   "cadeira de rodas",
   "caderno",
@@ -20,25 +22,36 @@
   "comprimido",
   "correios",
   "cronômetro",
+  "despertador",
   "dragão",
   "ervilhas",
   "estetoscópio",
   "fita de vídeo",
   "formiga",
+  "gato",
   "gengibre",
   "giz de cera",
   "gravata",
   "hotel",
   "joaninha",
+  "lenha",
   "leão",
   "lixeira",
+  "lâmpada",
   "medalha de ouro",
   "microscópio",
+  "morcego",
   "muleta",
   "novelo",
+  "ovelha",
   "patins de gelo",
   "pimentão",
+  "pinguim",
+  "pomba",
   "praia",
+  "presente",
+  "pássaro",
+  "raposa",
   "rinoceronte",
   "saco de dinheiro",
   "sacolas de compras",
@@ -49,7 +62,9 @@
   "tigre",
   "troféu",
   "unicórnio",
+  "urso-polar",
   "vara de pescar",
+  "águia",
   "óculos de sol"
  ],
  "shorts": [
@@ -212,6 +227,54 @@
    "url": "https://youtube.com/shorts/RNVh07eMAMw",
    "modo": "programado",
    "publica": "2026-12-12T23:00:00.000Z"
+  },
+  {
+   "nombre": "q20261212-0712-1",
+   "fecha": "2026-12-12T07:18:11.000Z",
+   "tema": "granja",
+   "palabras": [
+    "Burro",
+    "Gato",
+    "Ovelha",
+    "Pomba",
+    "Pássaro"
+   ],
+   "titulo": "¿Aciertas estas 5 palabras en portugués de Brasil? (la granja) 🇧🇷 #shorts",
+   "url": "https://youtube.com/shorts/IhAMJkCKQR0",
+   "modo": "programado",
+   "publica": "2026-12-13T01:00:00.000Z"
+  },
+  {
+   "nombre": "q20261212-0712-2",
+   "fecha": "2026-12-12T07:18:13.000Z",
+   "tema": "casa",
+   "palabras": [
+    "Balde",
+    "Despertador",
+    "Lenha",
+    "Presente",
+    "Lâmpada"
+   ],
+   "titulo": "¿Cómo se dice «cubo» en portugués? 🤔 Quiz de la casa #shorts",
+   "url": "https://youtube.com/shorts/cwb3TwAAVsY",
+   "modo": "programado",
+   "publica": "2026-12-13T03:00:00.000Z"
+  },
+  {
+   "nombre": "q20261212-0712-3",
+   "fecha": "2026-12-12T07:18:16.000Z",
+   "tema": "salvajes",
+   "palabras": [
+    "Águia",
+    "Pinguim",
+    "Raposa",
+    "Morcego",
+    "Urso-polar"
+   ],
+   "titulo": "¿Sabes decir estos 5 animales salvajes en portugués? 🇧🇷 #shorts",
+   "url": "https://youtube.com/shorts/TypAuAF_p6E",
+   "modo": "programado",
+   "publica": "2026-12-13T14:00:00.000Z"
   }
  ]
 }
