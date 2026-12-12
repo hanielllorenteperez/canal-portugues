@@ -18,3 +18,6 @@ Libreta de palabras usadas: `quiz/estado-bot.json`.
 - ¿Sabes decir estas 5 cosas del médico en portugués? 🇧🇷 #shorts → https://youtube.com/shorts/8SN-kE9HEGw (público el 2026-12-12T17:00:00.000Z UTC)
 - Quiz de portugués: deportes 🇧🇷 ¿Aciertas las 5? #shorts → https://youtube.com/shorts/Zkn76ZA6knQ (público el 2026-12-12T20:00:00.000Z UTC)
 - ¿Cómo se dice «guisantes» en portugués? 🤔 Quiz de verduras #shorts → https://youtube.com/shorts/RNVh07eMAMw (público el 2026-12-12T23:00:00.000Z UTC)
+
+### 2026-12-12 03:54 UTC · pedidos 3 · montados 3 · subida: programado · [run](https://github.com/hanielllorenteperez/canal-portugues/actions/runs/48927066641)
+- (nada subido)
