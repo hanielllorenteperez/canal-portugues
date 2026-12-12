@@ -1,10 +1,14 @@
 {
  "ciclo": 1,
  "usadas": [
+  "alface",
+  "alho",
+  "alvo",
   "barata",
   "besouro",
   "bota",
   "cadeado",
+  "cadeira de rodas",
   "caderno",
   "capacete",
   "carrinho de compras",
@@ -13,28 +17,39 @@
   "casa mal-assombrada",
   "chapéu",
   "clipe",
+  "comprimido",
   "correios",
   "cronômetro",
   "dragão",
+  "ervilhas",
+  "estetoscópio",
   "fita de vídeo",
   "formiga",
+  "gengibre",
   "giz de cera",
   "gravata",
   "hotel",
   "joaninha",
   "leão",
   "lixeira",
+  "medalha de ouro",
   "microscópio",
+  "muleta",
   "novelo",
+  "patins de gelo",
+  "pimentão",
   "praia",
   "rinoceronte",
   "saco de dinheiro",
   "sacolas de compras",
+  "sangue",
   "sofá",
   "tachinha",
   "teia de aranha",
   "tigre",
+  "troféu",
   "unicórnio",
+  "vara de pescar",
   "óculos de sol"
  ],
  "shorts": [
@@ -149,6 +164,54 @@
    "url": "https://youtube.com/shorts/ik2wqLHKcM4",
    "modo": "programado",
    "publica": "2026-12-12T14:00:00.000Z"
+  },
+  {
+   "nombre": "q20261212-0140-1",
+   "fecha": "2026-12-12T01:56:00.000Z",
+   "tema": "salud",
+   "palabras": [
+    "Estetoscópio",
+    "Comprimido",
+    "Sangue",
+    "Cadeira de rodas",
+    "Muleta"
+   ],
+   "titulo": "¿Sabes decir estas 5 cosas del médico en portugués? 🇧🇷 #shorts",
+   "url": "https://youtube.com/shorts/8SN-kE9HEGw",
+   "modo": "programado",
+   "publica": "2026-12-12T17:00:00.000Z"
+  },
+  {
+   "nombre": "q20261212-0140-2",
+   "fecha": "2026-12-12T01:56:02.000Z",
+   "tema": "deportes",
+   "palabras": [
+    "Medalha de ouro",
+    "Alvo",
+    "Patins de gelo",
+    "Vara de pescar",
+    "Troféu"
+   ],
+   "titulo": "Quiz de portugués: deportes 🇧🇷 ¿Aciertas las 5? #shorts",
+   "url": "https://youtube.com/shorts/Zkn76ZA6knQ",
+   "modo": "programado",
+   "publica": "2026-12-12T20:00:00.000Z"
+  },
+  {
+   "nombre": "q20261212-0140-3",
+   "fecha": "2026-12-12T01:56:05.000Z",
+   "tema": "verduras",
+   "palabras": [
+    "Ervilhas",
+    "Alho",
+    "Pimentão",
+    "Alface",
+    "Gengibre"
+   ],
+   "titulo": "¿Cómo se dice «guisantes» en portugués? 🤔 Quiz de verduras #shorts",
+   "url": "https://youtube.com/shorts/RNVh07eMAMw",
+   "modo": "programado",
+   "publica": "2026-12-12T23:00:00.000Z"
   }
  ]
 }

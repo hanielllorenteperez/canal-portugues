@@ -13,3 +13,8 @@ Libreta de palabras usadas: `quiz/estado-bot.json`.
 - ¿Aciertas estas 5 palabras en portugués de Brasil? (el colegio) 🇧🇷 #shorts → https://youtube.com/shorts/AxF6wOOk4FI (público el 2026-12-12T01:00:00.000Z UTC)
 - ¿Aciertas estas 5 palabras en portugués de Brasil? (bichos) 🇧🇷 #shorts → https://youtube.com/shorts/_7dyZS1_yoM (público el 2026-12-12T03:00:00.000Z UTC)
 - ¿Aciertas estas 5 palabras en portugués de Brasil? (lugares) 🇧🇷 #shorts → https://youtube.com/shorts/ik2wqLHKcM4 (público el 2026-12-12T14:00:00.000Z UTC)
+
+### 2026-12-12 01:56 UTC · pedidos 6 · montados 6 · subida: programado · [run](https://github.com/hanielllorenteperez/canal-portugues/actions/runs/48914262293)
+- ¿Sabes decir estas 5 cosas del médico en portugués? 🇧🇷 #shorts → https://youtube.com/shorts/8SN-kE9HEGw (público el 2026-12-12T17:00:00.000Z UTC)
+- Quiz de portugués: deportes 🇧🇷 ¿Aciertas las 5? #shorts → https://youtube.com/shorts/Zkn76ZA6knQ (público el 2026-12-12T20:00:00.000Z UTC)
+- ¿Cómo se dice «guisantes» en portugués? 🤔 Quiz de verduras #shorts → https://youtube.com/shorts/RNVh07eMAMw (público el 2026-12-12T23:00:00.000Z UTC)
