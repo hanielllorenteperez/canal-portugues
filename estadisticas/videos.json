@@ -1,11 +1,11 @@
 {
- "leido": "2026-12-12T15:33:11Z",
+ "leido": "2026-12-13T06:05:09Z",
  "canal": {
   "nombre": "¿Lo Sabes en Portugués?",
-  "suscriptores": 6,
+  "suscriptores": 7,
   "suscriptores_ocultos": false,
   "vistas": 2756,
-  "videos": 6
+  "videos": 11
  },
  "videos": {
   "wr2KB5sD2BU": {
@@ -19,7 +19,7 @@
   "2wZx_jNAE2E": {
    "titulo": "¿Cómo se dice «sofá» en portugués? 🤔 Quiz de la casa #shorts",
    "visible": "public",
-   "vistas": 1015,
+   "vistas": 1017,
    "likes": 7,
    "comentarios": 0,
    "ultimos": []
@@ -27,7 +27,7 @@
   "p8PzriH6j7A": {
    "titulo": "¿Aciertas estas 5 palabras en portugués de Brasil? (ropa) 🇧🇷 #shorts",
    "visible": "public",
-   "vistas": 1014,
+   "vistas": 1015,
    "likes": 9,
    "comentarios": 0,
    "ultimos": []
@@ -35,7 +35,7 @@
   "B3GpXXGv0Cw": {
    "titulo": "¿Cómo se dice «bolsas de la compra» en portugués? 🤔 Quiz de tecnología #shorts",
    "visible": "public",
-   "vistas": 267,
+   "vistas": 358,
    "likes": 4,
    "comentarios": 0,
    "ultimos": []
@@ -43,15 +43,15 @@
   "AxF6wOOk4FI": {
    "titulo": "¿Aciertas estas 5 palabras en portugués de Brasil? (el colegio) 🇧🇷 #shorts",
    "visible": "public",
-   "vistas": 450,
-   "likes": 11,
+   "vistas": 1067,
+   "likes": 14,
    "comentarios": 0,
    "ultimos": []
   },
   "_7dyZS1_yoM": {
    "titulo": "¿Aciertas estas 5 palabras en portugués de Brasil? (bichos) 🇧🇷 #shorts",
    "visible": "public",
-   "vistas": 325,
+   "vistas": 407,
    "likes": 5,
    "comentarios": 0,
    "ultimos": []
@@ -59,46 +59,46 @@
   "ik2wqLHKcM4": {
    "titulo": "¿Aciertas estas 5 palabras en portugués de Brasil? (lugares) 🇧🇷 #shorts",
    "visible": "public",
-   "vistas": 0,
+   "vistas": 4,
    "likes": 0,
    "comentarios": 0,
    "ultimos": []
   },
   "8SN-kE9HEGw": {
    "titulo": "¿Sabes decir estas 5 cosas del médico en portugués? 🇧🇷 #shorts",
-   "visible": "private",
-   "vistas": 0,
+   "visible": "public",
+   "vistas": 2,
    "likes": 0,
    "comentarios": 0,
    "ultimos": []
   },
   "Zkn76ZA6knQ": {
    "titulo": "Quiz de portugués: deportes 🇧🇷 ¿Aciertas las 5? #shorts",
-   "visible": "private",
-   "vistas": 0,
+   "visible": "public",
+   "vistas": 2,
    "likes": 0,
    "comentarios": 0,
    "ultimos": []
   },
   "RNVh07eMAMw": {
    "titulo": "¿Cómo se dice «guisantes» en portugués? 🤔 Quiz de verduras #shorts",
-   "visible": "private",
-   "vistas": 0,
+   "visible": "public",
+   "vistas": 6,
    "likes": 0,
    "comentarios": 0,
    "ultimos": []
   },
   "IhAMJkCKQR0": {
    "titulo": "¿Aciertas estas 5 palabras en portugués de Brasil? (la granja) 🇧🇷 #shorts",
-   "visible": "private",
-   "vistas": 0,
+   "visible": "public",
+   "vistas": 4,
    "likes": 0,
    "comentarios": 0,
    "ultimos": []
   },
   "cwb3TwAAVsY": {
    "titulo": "¿Cómo se dice «cubo» en portugués? 🤔 Quiz de la casa #shorts",
-   "visible": "private",
+   "visible": "public",
    "vistas": 0,
    "likes": 0,
    "comentarios": 0,
@@ -106,6 +106,54 @@
   },
   "TypAuAF_p6E": {
    "titulo": "¿Sabes decir estos 5 animales salvajes en portugués? 🇧🇷 #shorts",
+   "visible": "private",
+   "vistas": 0,
+   "likes": 0,
+   "comentarios": 0,
+   "ultimos": []
+  },
+  "YwVyQIpZ4UI": {
+   "titulo": "Quiz de portugués: el baño 🇧🇷 ¿Aciertas las 5? #shorts",
+   "visible": "private",
+   "vistas": 0,
+   "likes": 0,
+   "comentarios": 0,
+   "ultimos": []
+  },
+  "S_J2BfBzDOk": {
+   "titulo": "¿Aciertas estas 5 palabras en portugués de Brasil? (herramientas) 🇧🇷 #shorts",
+   "visible": "private",
+   "vistas": 0,
+   "likes": 0,
+   "comentarios": 0,
+   "ultimos": []
+  },
+  "Yk7lr__cxiQ": {
+   "titulo": "¿Aciertas estas 5 palabras en portugués de Brasil? (el colegio) 🇧🇷 #shorts",
+   "visible": "private",
+   "vistas": 0,
+   "likes": 0,
+   "comentarios": 0,
+   "ultimos": []
+  },
+  "PpnpPSwSe5I": {
+   "titulo": "Quiz de portugués: frutas 🇧🇷 ¿Aciertas las 5? #shorts",
+   "visible": "private",
+   "vistas": 0,
+   "likes": 0,
+   "comentarios": 0,
+   "ultimos": []
+  },
+  "9sZK_25-RVA": {
+   "titulo": "Quiz de portugués: comida 🇧🇷 ¿Aciertas las 5? #shorts",
+   "visible": "private",
+   "vistas": 0,
+   "likes": 0,
+   "comentarios": 0,
+   "ultimos": []
+  },
+  "V3kwQFv7fdU": {
+   "titulo": "Quiz de portugués: el mar 🇧🇷 ¿Aciertas las 5? #shorts",
    "visible": "private",
    "vistas": 0,
    "likes": 0,
