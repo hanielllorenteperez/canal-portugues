@@ -26,3 +26,11 @@ Libreta de palabras usadas: `quiz/estado-bot.json`.
 - ¿Aciertas estas 5 palabras en portugués de Brasil? (la granja) 🇧🇷 #shorts → https://youtube.com/shorts/IhAMJkCKQR0 (público el 2026-12-13T01:00:00.000Z UTC)
 - ¿Cómo se dice «cubo» en portugués? 🤔 Quiz de la casa #shorts → https://youtube.com/shorts/cwb3TwAAVsY (público el 2026-12-13T03:00:00.000Z UTC)
 - ¿Sabes decir estos 5 animales salvajes en portugués? 🇧🇷 #shorts → https://youtube.com/shorts/TypAuAF_p6E (público el 2026-12-13T14:00:00.000Z UTC)
+
+### 2026-12-13 00:29 UTC · pedidos 6 · montados 6 · subida: programado · [run](https://github.com/hanielllorenteperez/canal-portugues/actions/runs/49044700833)
+- Quiz de portugués: el baño 🇧🇷 ¿Aciertas las 5? #shorts → https://youtube.com/shorts/YwVyQIpZ4UI (público el 2026-12-13T17:00:00.000Z UTC)
+- ¿Aciertas estas 5 palabras en portugués de Brasil? (herramientas) 🇧🇷 #shorts → https://youtube.com/shorts/S_J2BfBzDOk (público el 2026-12-13T20:00:00.000Z UTC)
+- ¿Aciertas estas 5 palabras en portugués de Brasil? (el colegio) 🇧🇷 #shorts → https://youtube.com/shorts/Yk7lr__cxiQ (público el 2026-12-13T23:00:00.000Z UTC)
+- Quiz de portugués: frutas 🇧🇷 ¿Aciertas las 5? #shorts → https://youtube.com/shorts/PpnpPSwSe5I (público el 2026-12-14T01:00:00.000Z UTC)
+- Quiz de portugués: comida 🇧🇷 ¿Aciertas las 5? #shorts → https://youtube.com/shorts/9sZK_25-RVA (público el 2026-12-14T03:00:00.000Z UTC)
+- Quiz de portugués: el mar 🇧🇷 ¿Aciertas las 5? #shorts → https://youtube.com/shorts/V3kwQFv7fdU (público el 2026-12-14T14:00:00.000Z UTC)
