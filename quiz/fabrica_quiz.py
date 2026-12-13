@@ -136,7 +136,16 @@ def elegir(temas, palabras, estado, cuantos, semilla=None):
     return elegidos
 
 
-def textos(tema, info, cinco, rnd):
+def sin_repetir(opciones, previos, rnd):
+    """Un título que no se haya usado en los últimos 60 Shorts (ni en esta tanda)."""
+    libres = [t for t in opciones if t not in previos]
+    t = rnd.choice(libres or opciones)
+    previos.add(t)
+    return t
+
+
+def textos(tema, info, cinco, rnd, previos=None, formato='normal'):
+    previos = set() if previos is None else previos
     frase = info["frase"]
     masc = frase.startswith("estos")
     todas = "todos" if masc else "todas"
@@ -145,6 +154,10 @@ def textos(tema, info, cinco, rnd):
         f"Reto de portugués de Brasil: ¿sabes decir {frase}? ¡Tienes tres segundos!",
         f"¡Vamos a jugar! ¿Sabes decir {frase} en portugués?",
         f"¿Te sabes {frase} en portugués? ¡A ver si aciertas {todas}!",
+        f"Cinco palabras en portugués. ¡Di la respuesta antes que yo!",
+        f"Escucha, piensa y repite. ¡Vamos con el portugués!",
+        f"A ver ese portugués: ¡tres segundos por palabra!",
+        f"Aprende {frase} en portugués jugando. ¡Empezamos!",
     ])
     outro = rnd.choice([
         "¿Cuántas acertaste? Escríbelo en los comentarios y suscríbete para aprender más.",
@@ -153,15 +166,28 @@ def textos(tema, info, cinco, rnd):
     ])
     f5 = frase.replace("cinco", "5")
     nombre = info["nombre"]
-    titulo = rnd.choice([
+    f1, f2 = cinco[1]['es'], cinco[2]['es']
+    titulos = [
         f"¿Sabes decir {f5} en portugués? 🇧🇷",
-        f"¿Cómo se dice «{cinco[0]['es']}» en portugués? 🤔 Quiz de {nombre}",
+        f"¿Cómo se dice «{cinco[0]['es']}» en portugués? 🤔",
         f"Quiz de portugués: {nombre} 🇧🇷 ¿Aciertas las 5?",
-        f"¿Aciertas estas 5 palabras en portugués de Brasil? ({nombre}) 🇧🇷",
-    ])
+        f"¿Aciertas estas 5 palabras en portugués? ({nombre}) 🇧🇷",
+        f"«{f1.capitalize()}» y «{f2}» en portugués, ¿las sabes? 🇧🇷",
+        f"5 palabras de {nombre} en portugués en 30 segundos ⏱️",
+        f"¿Sabrías decir «{f2}» en portugués? 🇧🇷",
+        f"Vocabulario de {nombre}: ¿cuánto portugués sabes? 🧠",
+        f"Aprende {nombre} en portugués jugando 🇧🇷",
+        f"Antes de que acabe el reloj: «{f1}» en portugués ⏳",
+        f"Mini clase de portugués: {nombre} 📚",
+    ]
     if tema == "mezcla":
-        titulo = rnd.choice(["¿Aciertas estas 5 palabras en portugués? 🇧🇷", "¿Cómo se dice en portugués? 🤔 5 palabras, 3 segundos"])
-    titulo = (titulo + " #shorts")[:100]
+        titulos = ["¿Aciertas estas 5 palabras en portugués? 🇧🇷", "¿Cómo se dice en portugués? 🤔 5 palabras, 3 segundos",
+                   f"«{f1.capitalize()}», «{f2}» y 3 más en portugués 🇧🇷", f"Mezcla de palabras en portugués: ¿cuántas sabes? 🧠"]
+    if formato == "sombra":
+        titulos = [f"Adivina la sombra y dilo en portugués 🇧🇷", f"¿Qué es esta sombra? Dilo en portugués 🕵️",
+                   f"Reto de sombras: {nombre} en portugués 👤", f"Solo ves la silueta… ¿lo sabes en portugués? 🇧🇷"]
+        intro = "Hoy solo ves la sombra. ¿Qué es, y cómo se dice en portugués?"
+    titulo = (sin_repetir(titulos, previos, rnd) + " #shorts")[:100]
     lista = ", ".join(f"{p['es']} → {p['en']}" for p in cinco)
     descripcion = (
         "¿Cuántas acertaste? 👇 Escríbelo en los comentarios.\n"
@@ -188,6 +214,7 @@ def preparar(cuantos):
     rnd = random.Random(ahora.timestamp())
     hechos = []
     n_color = len(estado["shorts"])
+    previos = {s.get("titulo", "").replace(" #shorts", "") for s in estado["shorts"][-60:]}
     for k, (tema, cinco) in enumerate(elegir(temas, palabras, tmp, cuantos, ahora.timestamp()), 1):
         # si falta algún dibujo, se cambia esa palabra por otra libre del mismo tema (o cualquiera)
         objetos = []
@@ -210,11 +237,13 @@ def preparar(cuantos):
         if len(objetos) < 5:
             print("  ⚠ no hay 5 palabras con dibujo; se salta este Short")
             continue
+        n = n_color + k - 1
+        formato = "sombra" if n % 4 == 3 else "normal"   # 1 de cada 4: adivinar por la silueta
         info = temas.get(tema, temas["mezcla"])
-        intro, outro, titulo, desc, etiq = textos(tema, info, [p for p, _ in objetos], rnd)
+        intro, outro, titulo, desc, etiq = textos(tema, info, [p for p, _ in objetos], rnd, previos, formato)
         nombre = f"q{ahora:%Y%m%d-%H%M}-{k}"
         receta = {
-            "idioma": "portugués", "bandera": "br",
+            "idioma": "portugués", "formato": formato, "estilo": n % 3, "bandera": "br",
             "voz_es": "es-ES-AlvaroNeural", "ritmo_es": "-4%", "voz_en": VOZ_PT,
             "intro": intro, "titulo": "¿Lo sabes en PORTUGUÉS?", "outro": outro, "musica": MUSICA[0],
             "objetos": [{"es": p["es"], "en": p["en"], "suena": p["suena"], "img": img,
