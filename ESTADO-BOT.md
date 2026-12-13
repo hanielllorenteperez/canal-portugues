@@ -34,3 +34,6 @@ Libreta de palabras usadas: `quiz/estado-bot.json`.
 - Quiz de portugués: frutas 🇧🇷 ¿Aciertas las 5? #shorts → https://youtube.com/shorts/PpnpPSwSe5I (público el 2026-12-14T01:00:00.000Z UTC)
 - Quiz de portugués: comida 🇧🇷 ¿Aciertas las 5? #shorts → https://youtube.com/shorts/9sZK_25-RVA (público el 2026-12-14T03:00:00.000Z UTC)
 - Quiz de portugués: el mar 🇧🇷 ¿Aciertas las 5? #shorts → https://youtube.com/shorts/V3kwQFv7fdU (público el 2026-12-14T14:00:00.000Z UTC)
+
+### 2026-12-13 14:32 UTC · pedidos 4 · montados 0 · subida: no · [run](https://github.com/hanielllorenteperez/canal-portugues/actions/runs/49122015157)
+- (nada subido)
