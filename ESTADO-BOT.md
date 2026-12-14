@@ -43,3 +43,11 @@ Libreta de palabras usadas: `quiz/estado-bot.json`.
 
 ### 2026-12-14 00:58 UTC · pedidos 2 · montados 2 · subida: no · [run](https://github.com/hanielllorenteperez/canal-portugues/actions/runs/49188021608)
 - (nada subido)
+
+### 2026-12-14 02:31 UTC · pedidos 6 · montados 6 · subida: programado · [run](https://github.com/hanielllorenteperez/canal-portugues/actions/runs/49196903314)
+- ¿Qué es esta sombra? Dilo en portugués 🕵️ #shorts → https://youtube.com/shorts/8o7U4oYWnvU (público el 2026-12-14T17:00:00.000Z UTC)
+- ¿Sabrías decir «pergamino» en portugués? 🇧🇷 #shorts → https://youtube.com/shorts/TsNVBJ8rAho (público el 2026-12-14T20:00:00.000Z UTC)
+- ¿Aciertas estas 5 palabras en portugués? (verduras) 🇧🇷 #shorts → https://youtube.com/shorts/vti6oMF8euM (público el 2026-12-14T23:00:00.000Z UTC)
+- ¿Cómo se dice «café» en portugués? 🤔 #shorts → https://youtube.com/shorts/HTQRTp7xqu4 (público el 2026-12-15T01:00:00.000Z UTC)
+- Adivina la sombra y dilo en portugués 🇧🇷 #shorts → https://youtube.com/shorts/mIyjT6pC1kU (público el 2026-12-15T03:00:00.000Z UTC)
+- Quiz de portugués: música 🇧🇷 ¿Aciertas las 5? #shorts → https://youtube.com/shorts/8ubcd5xk6WU (público el 2026-12-15T14:00:00.000Z UTC)
