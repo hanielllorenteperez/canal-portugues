@@ -51,3 +51,11 @@ Libreta de palabras usadas: `quiz/estado-bot.json`.
 - ¿Cómo se dice «café» en portugués? 🤔 #shorts → https://youtube.com/shorts/HTQRTp7xqu4 (público el 2026-12-15T01:00:00.000Z UTC)
 - Adivina la sombra y dilo en portugués 🇧🇷 #shorts → https://youtube.com/shorts/mIyjT6pC1kU (público el 2026-12-15T03:00:00.000Z UTC)
 - Quiz de portugués: música 🇧🇷 ¿Aciertas las 5? #shorts → https://youtube.com/shorts/8ubcd5xk6WU (público el 2026-12-15T14:00:00.000Z UTC)
+
+### 2026-12-15 05:39 UTC · pedidos 6 · montados 6 · subida: programado · [run](https://github.com/hanielllorenteperez/canal-portugues/actions/runs/49470366659)
+- 5 palabras de herramientas en portugués en 30 segundos ⏱️ #shorts → https://youtube.com/shorts/PIkjGIYrANk (público el 2026-12-15T17:00:00.000Z UTC)
+- ¿Sabrías decir «pavo real» en portugués? 🇧🇷 #shorts → https://youtube.com/shorts/HeGgFrzQoFM (público el 2026-12-15T20:00:00.000Z UTC)
+- Reto de sombras: la cocina en portugués 👤 #shorts → https://youtube.com/shorts/jCuzCJZl2bA (público el 2026-12-15T23:00:00.000Z UTC)
+- Antes de que acabe el reloj: «palomitas» en portugués ⏳ #shorts → https://youtube.com/shorts/ziZQuHpNmyA (público el 2026-12-16T01:00:00.000Z UTC)
+- ¿Aciertas estas 5 palabras en portugués? (la naturaleza) 🇧🇷 #shorts → https://youtube.com/shorts/9d3kJUmtiuY (público el 2026-12-16T03:00:00.000Z UTC)
+- Quiz de portugués: viajes 🇧🇷 ¿Aciertas las 5? #shorts → https://youtube.com/shorts/be6CYj7kWOY (público el 2026-12-16T14:00:00.000Z UTC)
