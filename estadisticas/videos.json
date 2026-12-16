@@ -1,11 +1,11 @@
 {
- "leido": "2026-12-15T12:37:04Z",
+ "leido": "2026-12-16T06:07:39Z",
  "canal": {
   "nombre": "¿Lo Sabes en Portugués?",
-  "suscriptores": 11,
+  "suscriptores": 16,
   "suscriptores_ocultos": false,
-  "vistas": 6569,
-  "videos": 23
+  "vistas": 6847,
+  "videos": 29
  },
  "videos": {
   "wr2KB5sD2BU": {
@@ -19,15 +19,15 @@
   "2wZx_jNAE2E": {
    "titulo": "¿Cómo se dice «sofá» en portugués? 🤔 Quiz de la casa #shorts",
    "visible": "public",
-   "vistas": 1187,
-   "likes": 8,
+   "vistas": 1190,
+   "likes": 9,
    "comentarios": 0,
    "ultimos": []
   },
   "p8PzriH6j7A": {
    "titulo": "¿Aciertas estas 5 palabras en portugués de Brasil? (ropa) 🇧🇷 #shorts",
    "visible": "public",
-   "vistas": 1030,
+   "vistas": 1033,
    "likes": 9,
    "comentarios": 0,
    "ultimos": []
@@ -35,7 +35,7 @@
   "B3GpXXGv0Cw": {
    "titulo": "¿Cómo se dice «bolsas de la compra» en portugués? 🤔 Quiz de tecnología #shorts",
    "visible": "public",
-   "vistas": 356,
+   "vistas": 360,
    "likes": 4,
    "comentarios": 0,
    "ultimos": []
@@ -99,7 +99,7 @@
   "cwb3TwAAVsY": {
    "titulo": "¿Cómo se dice «cubo» en portugués? 🤔 Quiz de la casa #shorts",
    "visible": "public",
-   "vistas": 4,
+   "vistas": 5,
    "likes": 0,
    "comentarios": 0,
    "ultimos": []
@@ -107,7 +107,7 @@
   "TypAuAF_p6E": {
    "titulo": "¿Sabes decir estos 5 animales salvajes en portugués? 🇧🇷 #shorts",
    "visible": "public",
-   "vistas": 3,
+   "vistas": 2,
    "likes": 0,
    "comentarios": 0,
    "ultimos": []
@@ -157,7 +157,7 @@
   "9sZK_25-RVA": {
    "titulo": "Quiz de portugués: comida 🇧🇷 ¿Aciertas las 5? #shorts",
    "visible": "public",
-   "vistas": 1008,
+   "vistas": 1007,
    "likes": 5,
    "comentarios": 0,
    "ultimos": []
@@ -165,15 +165,15 @@
   "V3kwQFv7fdU": {
    "titulo": "Quiz de portugués: el mar 🇧🇷 ¿Aciertas las 5? #shorts",
    "visible": "public",
-   "vistas": 691,
-   "likes": 5,
+   "vistas": 784,
+   "likes": 10,
    "comentarios": 0,
    "ultimos": []
   },
   "8o7U4oYWnvU": {
    "titulo": "¿Qué es esta sombra? Dilo en portugués 🕵️ #shorts",
    "visible": "public",
-   "vistas": 3,
+   "vistas": 39,
    "likes": 0,
    "comentarios": 0,
    "ultimos": []
@@ -181,7 +181,7 @@
   "TsNVBJ8rAho": {
    "titulo": "¿Sabrías decir «pergamino» en portugués? 🇧🇷 #shorts",
    "visible": "public",
-   "vistas": 9,
+   "vistas": 346,
    "likes": 2,
    "comentarios": 1,
    "ultimos": [
@@ -199,15 +199,15 @@
   "vti6oMF8euM": {
    "titulo": "¿Aciertas estas 5 palabras en portugués? (verduras) 🇧🇷 #shorts",
    "visible": "public",
-   "vistas": 2,
-   "likes": 0,
+   "vistas": 282,
+   "likes": 6,
    "comentarios": 0,
    "ultimos": []
   },
   "HTQRTp7xqu4": {
    "titulo": "¿Cómo se dice «café» en portugués? 🤔 #shorts",
    "visible": "public",
-   "vistas": 2,
+   "vistas": 5,
    "likes": 0,
    "comentarios": 0,
    "ultimos": []
@@ -215,61 +215,109 @@
   "mIyjT6pC1kU": {
    "titulo": "Adivina la sombra y dilo en portugués 🇧🇷 #shorts",
    "visible": "public",
-   "vistas": 1,
-   "likes": 0,
+   "vistas": 686,
+   "likes": 8,
    "comentarios": 0,
    "ultimos": []
   },
   "8ubcd5xk6WU": {
    "titulo": "Quiz de portugués: música 🇧🇷 ¿Aciertas las 5? #shorts",
-   "visible": "private",
-   "vistas": 0,
-   "likes": 0,
+   "visible": "public",
+   "vistas": 44,
+   "likes": 2,
    "comentarios": 0,
    "ultimos": []
   },
   "PIkjGIYrANk": {
    "titulo": "5 palabras de herramientas en portugués en 30 segundos ⏱️ #shorts",
-   "visible": "private",
-   "vistas": 0,
+   "visible": "public",
+   "vistas": 24,
    "likes": 0,
    "comentarios": 0,
    "ultimos": []
   },
   "HeGgFrzQoFM": {
    "titulo": "¿Sabrías decir «pavo real» en portugués? 🇧🇷 #shorts",
-   "visible": "private",
-   "vistas": 0,
-   "likes": 0,
+   "visible": "public",
+   "vistas": 728,
+   "likes": 9,
    "comentarios": 0,
    "ultimos": []
   },
   "jCuzCJZl2bA": {
    "titulo": "Reto de sombras: la cocina en portugués 👤 #shorts",
-   "visible": "private",
-   "vistas": 0,
-   "likes": 0,
+   "visible": "public",
+   "vistas": 8,
+   "likes": 2,
    "comentarios": 0,
    "ultimos": []
   },
   "ziZQuHpNmyA": {
    "titulo": "Antes de que acabe el reloj: «palomitas» en portugués ⏳ #shorts",
-   "visible": "private",
-   "vistas": 0,
+   "visible": "public",
+   "vistas": 3,
    "likes": 0,
    "comentarios": 0,
    "ultimos": []
   },
   "9d3kJUmtiuY": {
    "titulo": "¿Aciertas estas 5 palabras en portugués? (la naturaleza) 🇧🇷 #shorts",
+   "visible": "public",
+   "vistas": 421,
+   "likes": 9,
+   "comentarios": 0,
+   "ultimos": []
+  },
+  "be6CYj7kWOY": {
+   "titulo": "Quiz de portugués: viajes 🇧🇷 ¿Aciertas las 5? #shorts",
    "visible": "private",
    "vistas": 0,
    "likes": 0,
    "comentarios": 0,
    "ultimos": []
   },
-  "be6CYj7kWOY": {
-   "titulo": "Quiz de portugués: viajes 🇧🇷 ¿Aciertas las 5? #shorts",
+  "X4AfS_geqV4": {
+   "titulo": "Reto de sombras: la casa en portugués 👤 #shorts",
+   "visible": "private",
+   "vistas": 0,
+   "likes": 0,
+   "comentarios": 0,
+   "ultimos": []
+  },
+  "LmSIUiayHcc": {
+   "titulo": "«Mando» y «dado» en portugués, ¿las sabes? 🇧🇷 #shorts",
+   "visible": "private",
+   "vistas": 0,
+   "likes": 0,
+   "comentarios": 0,
+   "ultimos": []
+  },
+  "Bc6MHveN1rc": {
+   "titulo": "¿Cómo se dice «tractor» en portugués? 🤔 #shorts",
+   "visible": "private",
+   "vistas": 0,
+   "likes": 0,
+   "comentarios": 0,
+   "ultimos": []
+  },
+  "Ul-Bi0lBDhM": {
+   "titulo": "Vocabulario de música: ¿cuánto portugués sabes? 🧠 #shorts",
+   "visible": "private",
+   "vistas": 0,
+   "likes": 0,
+   "comentarios": 0,
+   "ultimos": []
+  },
+  "gsOxnx4D2vE": {
+   "titulo": "Solo ves la silueta… ¿lo sabes en portugués? 🇧🇷 #shorts",
+   "visible": "private",
+   "vistas": 0,
+   "likes": 0,
+   "comentarios": 0,
+   "ultimos": []
+  },
+  "H1kmPf1wZ7w": {
+   "titulo": "¿Sabrías decir «volcán» en portugués? 🇧🇷 #shorts",
    "visible": "private",
    "vistas": 0,
    "likes": 0,
