@@ -67,3 +67,11 @@ Libreta de palabras usadas: `quiz/estado-bot.json`.
 - Vocabulario de música: ¿cuánto portugués sabes? 🧠 #shorts → https://youtube.com/shorts/Ul-Bi0lBDhM (público el 2026-12-17T01:00:00.000Z UTC)
 - Solo ves la silueta… ¿lo sabes en portugués? 🇧🇷 #shorts → https://youtube.com/shorts/gsOxnx4D2vE (público el 2026-12-17T03:00:00.000Z UTC)
 - ¿Sabrías decir «volcán» en portugués? 🇧🇷 #shorts → https://youtube.com/shorts/H1kmPf1wZ7w (público el 2026-12-17T14:00:00.000Z UTC)
+
+### 2026-12-17 01:12 UTC · pedidos 6 · montados 6 · subida: programado · [run](https://github.com/hanielllorenteperez/canal-portugues/actions/runs/49946309621)
+- Antes de que acabe el reloj: «mochila» en portugués ⏳ #shorts → https://youtube.com/shorts/u9kcbbDYTsc (público el 2026-12-17T17:00:00.000Z UTC)
+- Mini clase de portugués: animales salvajes 📚 #shorts → https://youtube.com/shorts/Q-kDafOfgrU (público el 2026-12-17T20:00:00.000Z UTC)
+- Reto de sombras: juegos y fiestas en portugués 👤 #shorts → https://youtube.com/shorts/DwRrfdWQKnI (público el 2026-12-17T23:00:00.000Z UTC)
+- ¿Aciertas estas 5 palabras en portugués? (el colegio) 🇧🇷 #shorts → https://youtube.com/shorts/M2zhrVjqjOs (público el 2026-12-18T01:00:00.000Z UTC)
+- ¿Sabrías decir «abeja» en portugués? 🇧🇷 #shorts → https://youtube.com/shorts/EvC9oVuHJlE (público el 2026-12-18T03:00:00.000Z UTC)
+- Aprende tecnología en portugués jugando 🇧🇷 #shorts → https://youtube.com/shorts/fD6cZKnmwvQ (público el 2026-12-18T14:00:00.000Z UTC)
