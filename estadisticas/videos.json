@@ -1,11 +1,11 @@
 {
- "leido": "2026-12-17T22:45:18Z",
+ "leido": "2026-12-18T00:59:35Z",
  "canal": {
   "nombre": "¿Lo Sabes en Portugués?",
-  "suscriptores": 17,
+  "suscriptores": 18,
   "suscriptores_ocultos": false,
   "vistas": 11377,
-  "videos": 37
+  "videos": 39
  },
  "videos": {
   "wr2KB5sD2BU": {
@@ -165,7 +165,7 @@
   "V3kwQFv7fdU": {
    "titulo": "Quiz de portugués: el mar 🇧🇷 ¿Aciertas las 5? #shorts",
    "visible": "public",
-   "vistas": 1120,
+   "vistas": 1121,
    "likes": 11,
    "comentarios": 0,
    "ultimos": []
@@ -255,7 +255,7 @@
   "ziZQuHpNmyA": {
    "titulo": "Antes de que acabe el reloj: «palomitas» en portugués ⏳ #shorts",
    "visible": "public",
-   "vistas": 6,
+   "vistas": 7,
    "likes": 0,
    "comentarios": 0,
    "ultimos": []
@@ -263,7 +263,7 @@
   "9d3kJUmtiuY": {
    "titulo": "¿Aciertas estas 5 palabras en portugués? (la naturaleza) 🇧🇷 #shorts",
    "visible": "public",
-   "vistas": 727,
+   "vistas": 728,
    "likes": 10,
    "comentarios": 0,
    "ultimos": []
@@ -271,7 +271,7 @@
   "be6CYj7kWOY": {
    "titulo": "Quiz de portugués: viajes 🇧🇷 ¿Aciertas las 5? #shorts",
    "visible": "public",
-   "vistas": 90,
+   "vistas": 93,
    "likes": 0,
    "comentarios": 0,
    "ultimos": []
@@ -279,7 +279,7 @@
   "X4AfS_geqV4": {
    "titulo": "Reto de sombras: la casa en portugués 👤 #shorts",
    "visible": "public",
-   "vistas": 196,
+   "vistas": 201,
    "likes": 4,
    "comentarios": 0,
    "ultimos": []
@@ -287,7 +287,7 @@
   "LmSIUiayHcc": {
    "titulo": "«Mando» y «dado» en portugués, ¿las sabes? 🇧🇷 #shorts",
    "visible": "public",
-   "vistas": 19,
+   "vistas": 21,
    "likes": 1,
    "comentarios": 0,
    "ultimos": []
@@ -295,7 +295,7 @@
   "Bc6MHveN1rc": {
    "titulo": "¿Cómo se dice «tractor» en portugués? 🤔 #shorts",
    "visible": "public",
-   "vistas": 80,
+   "vistas": 114,
    "likes": 1,
    "comentarios": 0,
    "ultimos": []
@@ -303,7 +303,7 @@
   "Ul-Bi0lBDhM": {
    "titulo": "Vocabulario de música: ¿cuánto portugués sabes? 🧠 #shorts",
    "visible": "public",
-   "vistas": 45,
+   "vistas": 51,
    "likes": 1,
    "comentarios": 0,
    "ultimos": []
@@ -311,7 +311,7 @@
   "gsOxnx4D2vE": {
    "titulo": "Solo ves la silueta… ¿lo sabes en portugués? 🇧🇷 #shorts",
    "visible": "public",
-   "vistas": 4,
+   "vistas": 6,
    "likes": 1,
    "comentarios": 0,
    "ultimos": []
@@ -319,7 +319,7 @@
   "H1kmPf1wZ7w": {
    "titulo": "¿Sabrías decir «volcán» en portugués? 🇧🇷 #shorts",
    "visible": "public",
-   "vistas": 29,
+   "vistas": 40,
    "likes": 1,
    "comentarios": 0,
    "ultimos": []
@@ -345,16 +345,16 @@
   "Q-kDafOfgrU": {
    "titulo": "Mini clase de portugués: animales salvajes 📚 #shorts",
    "visible": "public",
-   "vistas": 22,
-   "likes": 1,
+   "vistas": 269,
+   "likes": 4,
    "comentarios": 0,
    "ultimos": []
   },
   "DwRrfdWQKnI": {
    "titulo": "Reto de sombras: juegos y fiestas en portugués 👤 #shorts",
-   "visible": "private",
-   "vistas": 0,
-   "likes": 0,
+   "visible": "public",
+   "vistas": 515,
+   "likes": 4,
    "comentarios": 0,
    "ultimos": []
   },
