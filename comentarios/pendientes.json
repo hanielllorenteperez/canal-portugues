@@ -1,6 +1,22 @@
 {
- "leido": "2026-12-17 17:21 UTC",
+ "leido": "2026-12-18 16:53 UTC",
  "max_respuestas_hoy": 7,
- "videos": {},
- "comentarios": []
+ "videos": {
+  "u9kcbbDYTsc": {
+   "titulo": "Antes de que acabe el reloj: «mochila» en portugués ⏳ #shorts",
+   "descripcion": "¿Cuántas acertaste? 👇 Escríbelo en los comentarios.\nPalabras de hoy: anillo → Anel, mochila → Mochila, guantes → Luvas, camiseta → Camiseta, bolso → Bolsa\n#aprenderportugues #portugues #portuguesbrasil #shorts\n\nMúsica: «Sneaky Snitch» Kevin MacLeod (incompetech.com), licencia CC BY 4.0.\nDibujos 3D: Microsoft Fluent Emoji (MIT)."
+  }
+ },
+ "comentarios": [
+  {
+   "id": "Ugw8csyTT6Bwol2A_5t4AaABAg",
+   "video": "u9kcbbDYTsc",
+   "autor": "@MaritoSanMartínyfurby",
+   "texto": "5",
+   "me_gusta": 0,
+   "fecha": "2026-12-17T22:37:33Z",
+   "respuestas_de_otros": [],
+   "video_titulo": "Antes de que acabe el reloj: «mochila» en portugués ⏳ #shorts"
+  }
+ ]
 }
