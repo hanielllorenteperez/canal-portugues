@@ -75,3 +75,11 @@ Libreta de palabras usadas: `quiz/estado-bot.json`.
 - ¿Aciertas estas 5 palabras en portugués? (el colegio) 🇧🇷 #shorts → https://youtube.com/shorts/M2zhrVjqjOs (público el 2026-12-18T01:00:00.000Z UTC)
 - ¿Sabrías decir «abeja» en portugués? 🇧🇷 #shorts → https://youtube.com/shorts/EvC9oVuHJlE (público el 2026-12-18T03:00:00.000Z UTC)
 - Aprende tecnología en portugués jugando 🇧🇷 #shorts → https://youtube.com/shorts/fD6cZKnmwvQ (público el 2026-12-18T14:00:00.000Z UTC)
+
+### 2026-12-18 15:25 UTC · pedidos 6 · montados 6 · subida: programado · [run](https://github.com/hanielllorenteperez/canal-portugues/actions/runs/50322820219)
+- Reto de sombras: comida en portugués 👤 #shorts → https://youtube.com/shorts/psEN3s0BqhU (público el 2026-12-18T17:00:00.000Z UTC)
+- ¿Aciertas estas 5 palabras en portugués? (transportes) 🇧🇷 #shorts → https://youtube.com/shorts/-eREX0JkfRs (público el 2026-12-18T20:00:00.000Z UTC)
+- «Bola de cristal» y «fuegos artificiales» en portugués, ¿las sabes? 🇧🇷 #shorts → https://youtube.com/shorts/xGhCtXheuIw (público el 2026-12-18T23:00:00.000Z UTC)
+- ¿Cómo se dice «delfín» en portugués? 🤔 #shorts → https://youtube.com/shorts/0UGDvi8k6VA (público el 2026-12-19T01:00:00.000Z UTC)
+- Reto de sombras: deportes en portugués 👤 #shorts → https://youtube.com/shorts/KMPXOptuTQc (público el 2026-12-19T03:00:00.000Z UTC)
+- «Flauta» y «auriculares» en portugués, ¿las sabes? 🇧🇷 #shorts → https://youtube.com/shorts/jMU_8tHqd-Q (público el 2026-12-19T14:00:00.000Z UTC)
