@@ -83,3 +83,11 @@ Libreta de palabras usadas: `quiz/estado-bot.json`.
 - ¿Cómo se dice «delfín» en portugués? 🤔 #shorts → https://youtube.com/shorts/0UGDvi8k6VA (público el 2026-12-19T01:00:00.000Z UTC)
 - Reto de sombras: deportes en portugués 👤 #shorts → https://youtube.com/shorts/KMPXOptuTQc (público el 2026-12-19T03:00:00.000Z UTC)
 - «Flauta» y «auriculares» en portugués, ¿las sabes? 🇧🇷 #shorts → https://youtube.com/shorts/jMU_8tHqd-Q (público el 2026-12-19T14:00:00.000Z UTC)
+
+### 2026-12-19 14:39 UTC · pedidos 6 · montados 6 · subida: programado · [run](https://github.com/hanielllorenteperez/canal-portugues/actions/runs/50498243183)
+- ¿Sabrías decir «cebolla» en portugués? 🇧🇷 #shorts → https://youtube.com/shorts/8r_2ZjA7C7o (público el 2026-12-19T17:00:00.000Z UTC)
+- ¿Aciertas estas 5 palabras en portugués? (ropa) 🇧🇷 #shorts → https://youtube.com/shorts/JG_YI6NHhWc (público el 2026-12-19T20:00:00.000Z UTC)
+- Adivina la sombra y dilo en portugués 🇧🇷 #shorts → https://youtube.com/shorts/5GkUpvF9vc4 (público el 2026-12-19T23:00:00.000Z UTC)
+- «Reloj» y «reloj de arena» en portugués, ¿las sabes? 🇧🇷 #shorts → https://youtube.com/shorts/mEHLv6yIJCc (público el 2026-12-20T01:00:00.000Z UTC)
+- ¿Sabrías decir «arcoíris» en portugués? 🇧🇷 #shorts → https://youtube.com/shorts/HL-LnrW7dQI (público el 2026-12-20T03:00:00.000Z UTC)
+- ¿Cómo se dice «lagarto» en portugués? 🤔 #shorts → https://youtube.com/shorts/B5iNbR87G7I (público el 2026-12-20T14:00:00.000Z UTC)
