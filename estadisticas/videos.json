@@ -1,11 +1,11 @@
 {
- "leido": "2026-12-19T15:27:15Z",
+ "leido": "2026-12-19T19:17:58Z",
  "canal": {
   "nombre": "¿Lo Sabes en Portugués?",
   "suscriptores": 19,
   "suscriptores_ocultos": false,
   "vistas": 15706,
-  "videos": 48
+  "videos": 49
  },
  "videos": {
   "wr2KB5sD2BU": {
@@ -27,7 +27,7 @@
   "p8PzriH6j7A": {
    "titulo": "¿Aciertas estas 5 palabras en portugués de Brasil? (ropa) 🇧🇷 #shorts",
    "visible": "public",
-   "vistas": 1042,
+   "vistas": 1043,
    "likes": 9,
    "comentarios": 0,
    "ultimos": []
@@ -67,7 +67,7 @@
   "8SN-kE9HEGw": {
    "titulo": "¿Sabes decir estas 5 cosas del médico en portugués? 🇧🇷 #shorts",
    "visible": "public",
-   "vistas": 9,
+   "vistas": 10,
    "likes": 0,
    "comentarios": 0,
    "ultimos": []
@@ -83,7 +83,7 @@
   "RNVh07eMAMw": {
    "titulo": "¿Cómo se dice «guisantes» en portugués? 🤔 Quiz de verduras #shorts",
    "visible": "public",
-   "vistas": 12,
+   "vistas": 13,
    "likes": 0,
    "comentarios": 0,
    "ultimos": []
@@ -239,7 +239,7 @@
   "HeGgFrzQoFM": {
    "titulo": "¿Sabrías decir «pavo real» en portugués? 🇧🇷 #shorts",
    "visible": "public",
-   "vistas": 1093,
+   "vistas": 1096,
    "likes": 12,
    "comentarios": 0,
    "ultimos": []
@@ -327,7 +327,7 @@
   "u9kcbbDYTsc": {
    "titulo": "Antes de que acabe el reloj: «mochila» en portugués ⏳ #shorts",
    "visible": "public",
-   "vistas": 969,
+   "vistas": 997,
    "likes": 7,
    "comentarios": 1,
    "ultimos": [
@@ -345,7 +345,7 @@
   "Q-kDafOfgrU": {
    "titulo": "Mini clase de portugués: animales salvajes 📚 #shorts",
    "visible": "public",
-   "vistas": 409,
+   "vistas": 410,
    "likes": 5,
    "comentarios": 0,
    "ultimos": []
@@ -361,7 +361,7 @@
   "M2zhrVjqjOs": {
    "titulo": "¿Aciertas estas 5 palabras en portugués? (el colegio) 🇧🇷 #shorts",
    "visible": "public",
-   "vistas": 963,
+   "vistas": 967,
    "likes": 5,
    "comentarios": 0,
    "ultimos": []
@@ -385,7 +385,7 @@
   "psEN3s0BqhU": {
    "titulo": "Reto de sombras: comida en portugués 👤 #shorts",
    "visible": "public",
-   "vistas": 99,
+   "vistas": 103,
    "likes": 1,
    "comentarios": 0,
    "ultimos": []
@@ -393,7 +393,7 @@
   "-eREX0JkfRs": {
    "titulo": "¿Aciertas estas 5 palabras en portugués? (transportes) 🇧🇷 #shorts",
    "visible": "public",
-   "vistas": 99,
+   "vistas": 100,
    "likes": 0,
    "comentarios": 0,
    "ultimos": []
@@ -401,7 +401,7 @@
   "xGhCtXheuIw": {
    "titulo": "«Bola de cristal» y «fuegos artificiales» en portugués, ¿las sabes? 🇧🇷 #shorts",
    "visible": "public",
-   "vistas": 38,
+   "vistas": 40,
    "likes": 0,
    "comentarios": 0,
    "ultimos": []
@@ -409,7 +409,7 @@
   "0UGDvi8k6VA": {
    "titulo": "¿Cómo se dice «delfín» en portugués? 🤔 #shorts",
    "visible": "public",
-   "vistas": 134,
+   "vistas": 146,
    "likes": 1,
    "comentarios": 0,
    "ultimos": []
@@ -417,7 +417,7 @@
   "KMPXOptuTQc": {
    "titulo": "Reto de sombras: deportes en portugués 👤 #shorts",
    "visible": "public",
-   "vistas": 176,
+   "vistas": 184,
    "likes": 0,
    "comentarios": 0,
    "ultimos": []
@@ -425,16 +425,16 @@
   "jMU_8tHqd-Q": {
    "titulo": "«Flauta» y «auriculares» en portugués, ¿las sabes? 🇧🇷 #shorts",
    "visible": "public",
-   "vistas": 0,
+   "vistas": 27,
    "likes": 0,
    "comentarios": 0,
    "ultimos": []
   },
   "8r_2ZjA7C7o": {
    "titulo": "¿Sabrías decir «cebolla» en portugués? 🇧🇷 #shorts",
-   "visible": "private",
-   "vistas": 0,
-   "likes": 0,
+   "visible": "public",
+   "vistas": 108,
+   "likes": 2,
    "comentarios": 0,
    "ultimos": []
   },
