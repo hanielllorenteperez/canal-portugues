@@ -1,8 +1,8 @@
 {
- "leido": "2026-12-20T00:00:27Z",
+ "leido": "2026-12-20T00:51:33Z",
  "canal": {
   "nombre": "¿Lo Sabes en Portugués?",
-  "suscriptores": 19,
+  "suscriptores": 20,
   "suscriptores_ocultos": false,
   "vistas": 15706,
   "videos": 51
@@ -393,7 +393,7 @@
   "-eREX0JkfRs": {
    "titulo": "¿Aciertas estas 5 palabras en portugués? (transportes) 🇧🇷 #shorts",
    "visible": "public",
-   "vistas": 111,
+   "vistas": 107,
    "likes": 0,
    "comentarios": 0,
    "ultimos": []
@@ -425,15 +425,15 @@
   "jMU_8tHqd-Q": {
    "titulo": "«Flauta» y «auriculares» en portugués, ¿las sabes? 🇧🇷 #shorts",
    "visible": "public",
-   "vistas": 27,
-   "likes": 0,
+   "vistas": 51,
+   "likes": 1,
    "comentarios": 0,
    "ultimos": []
   },
   "8r_2ZjA7C7o": {
    "titulo": "¿Sabrías decir «cebolla» en portugués? 🇧🇷 #shorts",
    "visible": "public",
-   "vistas": 240,
+   "vistas": 292,
    "likes": 3,
    "comentarios": 0,
    "ultimos": []
@@ -442,15 +442,25 @@
    "titulo": "¿Aciertas estas 5 palabras en portugués? (ropa) 🇧🇷 #shorts",
    "visible": "public",
    "vistas": 400,
-   "likes": 3,
-   "comentarios": 0,
-   "ultimos": []
+   "likes": 6,
+   "comentarios": 1,
+   "ultimos": [
+    {
+     "autor": "@creacionestars",
+     "texto": "ninguna",
+     "likes": 1,
+     "fecha": "2026-12-20T00:19:50Z",
+     "nuestro": false,
+     "respondido": false,
+     "respuesta": ""
+    }
+   ]
   },
   "5GkUpvF9vc4": {
    "titulo": "Adivina la sombra y dilo en portugués 🇧🇷 #shorts",
    "visible": "public",
-   "vistas": 45,
-   "likes": 0,
+   "vistas": 70,
+   "likes": 1,
    "comentarios": 0,
    "ultimos": []
   },
