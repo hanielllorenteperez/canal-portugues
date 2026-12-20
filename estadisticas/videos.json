@@ -1,11 +1,11 @@
 {
- "leido": "2026-12-19T19:46:38Z",
+ "leido": "2026-12-20T00:00:27Z",
  "canal": {
   "nombre": "¿Lo Sabes en Portugués?",
   "suscriptores": 19,
   "suscriptores_ocultos": false,
   "vistas": 15706,
-  "videos": 48
+  "videos": 51
  },
  "videos": {
   "wr2KB5sD2BU": {
@@ -27,7 +27,7 @@
   "p8PzriH6j7A": {
    "titulo": "¿Aciertas estas 5 palabras en portugués de Brasil? (ropa) 🇧🇷 #shorts",
    "visible": "public",
-   "vistas": 1043,
+   "vistas": 1044,
    "likes": 9,
    "comentarios": 0,
    "ultimos": []
@@ -131,7 +131,7 @@
   "Yk7lr__cxiQ": {
    "titulo": "¿Aciertas estas 5 palabras en portugués de Brasil? (el colegio) 🇧🇷 #shorts",
    "visible": "public",
-   "vistas": 6,
+   "vistas": 7,
    "likes": 0,
    "comentarios": 0,
    "ultimos": []
@@ -345,7 +345,7 @@
   "Q-kDafOfgrU": {
    "titulo": "Mini clase de portugués: animales salvajes 📚 #shorts",
    "visible": "public",
-   "vistas": 410,
+   "vistas": 411,
    "likes": 5,
    "comentarios": 0,
    "ultimos": []
@@ -361,7 +361,7 @@
   "M2zhrVjqjOs": {
    "titulo": "¿Aciertas estas 5 palabras en portugués? (el colegio) 🇧🇷 #shorts",
    "visible": "public",
-   "vistas": 967,
+   "vistas": 970,
    "likes": 5,
    "comentarios": 0,
    "ultimos": []
@@ -369,7 +369,7 @@
   "EvC9oVuHJlE": {
    "titulo": "¿Sabrías decir «abeja» en portugués? 🇧🇷 #shorts",
    "visible": "public",
-   "vistas": 475,
+   "vistas": 477,
    "likes": 3,
    "comentarios": 0,
    "ultimos": []
@@ -377,7 +377,7 @@
   "fD6cZKnmwvQ": {
    "titulo": "Aprende tecnología en portugués jugando 🇧🇷 #shorts",
    "visible": "public",
-   "vistas": 63,
+   "vistas": 64,
    "likes": 0,
    "comentarios": 0,
    "ultimos": []
@@ -385,7 +385,7 @@
   "psEN3s0BqhU": {
    "titulo": "Reto de sombras: comida en portugués 👤 #shorts",
    "visible": "public",
-   "vistas": 103,
+   "vistas": 116,
    "likes": 1,
    "comentarios": 0,
    "ultimos": []
@@ -393,7 +393,7 @@
   "-eREX0JkfRs": {
    "titulo": "¿Aciertas estas 5 palabras en portugués? (transportes) 🇧🇷 #shorts",
    "visible": "public",
-   "vistas": 100,
+   "vistas": 111,
    "likes": 0,
    "comentarios": 0,
    "ultimos": []
@@ -401,7 +401,7 @@
   "xGhCtXheuIw": {
    "titulo": "«Bola de cristal» y «fuegos artificiales» en portugués, ¿las sabes? 🇧🇷 #shorts",
    "visible": "public",
-   "vistas": 40,
+   "vistas": 43,
    "likes": 0,
    "comentarios": 0,
    "ultimos": []
@@ -409,7 +409,7 @@
   "0UGDvi8k6VA": {
    "titulo": "¿Cómo se dice «delfín» en portugués? 🤔 #shorts",
    "visible": "public",
-   "vistas": 146,
+   "vistas": 156,
    "likes": 1,
    "comentarios": 0,
    "ultimos": []
@@ -417,7 +417,7 @@
   "KMPXOptuTQc": {
    "titulo": "Reto de sombras: deportes en portugués 👤 #shorts",
    "visible": "public",
-   "vistas": 184,
+   "vistas": 192,
    "likes": 0,
    "comentarios": 0,
    "ultimos": []
@@ -433,23 +433,23 @@
   "8r_2ZjA7C7o": {
    "titulo": "¿Sabrías decir «cebolla» en portugués? 🇧🇷 #shorts",
    "visible": "public",
-   "vistas": 200,
+   "vistas": 240,
    "likes": 3,
    "comentarios": 0,
    "ultimos": []
   },
   "JG_YI6NHhWc": {
    "titulo": "¿Aciertas estas 5 palabras en portugués? (ropa) 🇧🇷 #shorts",
-   "visible": "private",
-   "vistas": 0,
-   "likes": 0,
+   "visible": "public",
+   "vistas": 400,
+   "likes": 3,
    "comentarios": 0,
    "ultimos": []
   },
   "5GkUpvF9vc4": {
    "titulo": "Adivina la sombra y dilo en portugués 🇧🇷 #shorts",
-   "visible": "private",
-   "vistas": 0,
+   "visible": "public",
+   "vistas": 45,
    "likes": 0,
    "comentarios": 0,
    "ultimos": []
