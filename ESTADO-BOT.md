@@ -99,3 +99,11 @@ Libreta de palabras usadas: `quiz/estado-bot.json`.
 - 5 palabras de tecnología en portugués en 30 segundos ⏱️ #shorts → https://youtube.com/shorts/tEU4g9hYZf4 (público el 2026-12-21T01:00:00.000Z UTC)
 - Reto de sombras: herramientas en portugués 👤 #shorts → https://youtube.com/shorts/92OowEjRlmg (público el 2026-12-21T03:00:00.000Z UTC)
 - ¿Sabrías decir «baloncesto» en portugués? 🇧🇷 #shorts → https://youtube.com/shorts/ko2CfEsjxHU (público el 2026-12-21T14:00:00.000Z UTC)
+
+### 2026-12-21 18:17 UTC · pedidos 6 · montados 6 · subida: programado · [run](https://github.com/hanielllorenteperez/canal-portugues/actions/runs/50863881257)
+- «Papel higiénico» y «pintalabios» en portugués, ¿las sabes? 🇧🇷 #shorts → https://youtube.com/shorts/Mg-j65QmpX8 (público el 2026-12-21T20:00:00.000Z UTC)
+- Aprende transportes en portugués jugando 🇧🇷 #shorts → https://youtube.com/shorts/zVD224POIKA (público el 2026-12-21T23:00:00.000Z UTC)
+- Reto de sombras: la naturaleza en portugués 👤 #shorts → https://youtube.com/shorts/M41nW4bRr18 (público el 2026-12-22T01:00:00.000Z UTC)
+- ¿Sabes decir estas 5 cosas para vestir en portugués? 🇧🇷 #shorts → https://youtube.com/shorts/Hm0Nm6oTkf8 (público el 2026-12-22T03:00:00.000Z UTC)
+- «Ganso» y «vaca» en portugués, ¿las sabes? 🇧🇷 #shorts → https://youtube.com/shorts/1QhtcQdB4Oc (público el 2026-12-22T14:00:00.000Z UTC)
+- ¿Cómo se dice «pastel» en portugués? 🤔 #shorts → https://youtube.com/shorts/X-OwCDtYnQM (público el 2026-12-22T17:00:00.000Z UTC)
