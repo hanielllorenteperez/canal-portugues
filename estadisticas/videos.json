@@ -1,11 +1,11 @@
 {
- "leido": "2026-12-21T11:42:57Z",
+ "leido": "2026-12-21T21:18:20Z",
  "canal": {
   "nombre": "¿Lo Sabes en Portugués?",
   "suscriptores": 22,
   "suscriptores_ocultos": false,
-  "vistas": 17666,
-  "videos": 59
+  "vistas": 17913,
+  "videos": 61
  },
  "videos": {
   "wr2KB5sD2BU": {
@@ -19,7 +19,7 @@
   "2wZx_jNAE2E": {
    "titulo": "¿Cómo se dice «sofá» en portugués? 🤔 Quiz de la casa #shorts",
    "visible": "public",
-   "vistas": 1192,
+   "vistas": 1193,
    "likes": 9,
    "comentarios": 0,
    "ultimos": []
@@ -75,7 +75,7 @@
   "Zkn76ZA6knQ": {
    "titulo": "Quiz de portugués: deportes 🇧🇷 ¿Aciertas las 5? #shorts",
    "visible": "public",
-   "vistas": 4,
+   "vistas": 5,
    "likes": 0,
    "comentarios": 0,
    "ultimos": []
@@ -345,7 +345,7 @@
   "Q-kDafOfgrU": {
    "titulo": "Mini clase de portugués: animales salvajes 📚 #shorts",
    "visible": "public",
-   "vistas": 426,
+   "vistas": 427,
    "likes": 5,
    "comentarios": 0,
    "ultimos": []
@@ -401,7 +401,7 @@
   "xGhCtXheuIw": {
    "titulo": "«Bola de cristal» y «fuegos artificiales» en portugués, ¿las sabes? 🇧🇷 #shorts",
    "visible": "public",
-   "vistas": 51,
+   "vistas": 52,
    "likes": 0,
    "comentarios": 0,
    "ultimos": []
@@ -433,7 +433,7 @@
   "8r_2ZjA7C7o": {
    "titulo": "¿Sabrías decir «cebolla» en portugués? 🇧🇷 #shorts",
    "visible": "public",
-   "vistas": 424,
+   "vistas": 426,
    "likes": 3,
    "comentarios": 0,
    "ultimos": []
@@ -475,7 +475,7 @@
   "HL-LnrW7dQI": {
    "titulo": "¿Sabrías decir «arcoíris» en portugués? 🇧🇷 #shorts",
    "visible": "public",
-   "vistas": 84,
+   "vistas": 81,
    "likes": 1,
    "comentarios": 0,
    "ultimos": []
@@ -483,7 +483,7 @@
   "B5iNbR87G7I": {
    "titulo": "¿Cómo se dice «lagarto» en portugués? 🤔 #shorts",
    "visible": "public",
-   "vistas": 95,
+   "vistas": 101,
    "likes": 0,
    "comentarios": 0,
    "ultimos": []
@@ -491,7 +491,7 @@
   "baVRrvG5hEo": {
    "titulo": "Reto de sombras: ropa en portugués 👤 #shorts",
    "visible": "public",
-   "vistas": 85,
+   "vistas": 86,
    "likes": 1,
    "comentarios": 0,
    "ultimos": []
@@ -499,7 +499,7 @@
   "jJUYbY9XrLw": {
    "titulo": "¿Aciertas estas 5 palabras en portugués? (frutas) 🇧🇷 #shorts",
    "visible": "public",
-   "vistas": 115,
+   "vistas": 120,
    "likes": 0,
    "comentarios": 0,
    "ultimos": []
@@ -507,7 +507,7 @@
   "_VHbniY1yZs": {
    "titulo": "¿Aciertas estas 5 palabras en portugués? (lugares) 🇧🇷 #shorts",
    "visible": "public",
-   "vistas": 15,
+   "vistas": 17,
    "likes": 0,
    "comentarios": 0,
    "ultimos": []
@@ -515,21 +515,69 @@
   "tEU4g9hYZf4": {
    "titulo": "5 palabras de tecnología en portugués en 30 segundos ⏱️ #shorts",
    "visible": "public",
-   "vistas": 40,
-   "likes": 0,
+   "vistas": 51,
+   "likes": 1,
    "comentarios": 0,
    "ultimos": []
   },
   "92OowEjRlmg": {
    "titulo": "Reto de sombras: herramientas en portugués 👤 #shorts",
    "visible": "public",
-   "vistas": 14,
+   "vistas": 16,
    "likes": 0,
    "comentarios": 0,
    "ultimos": []
   },
   "ko2CfEsjxHU": {
    "titulo": "¿Sabrías decir «baloncesto» en portugués? 🇧🇷 #shorts",
+   "visible": "public",
+   "vistas": 53,
+   "likes": 0,
+   "comentarios": 0,
+   "ultimos": []
+  },
+  "Mg-j65QmpX8": {
+   "titulo": "«Papel higiénico» y «pintalabios» en portugués, ¿las sabes? 🇧🇷 #shorts",
+   "visible": "public",
+   "vistas": 5,
+   "likes": 0,
+   "comentarios": 0,
+   "ultimos": []
+  },
+  "zVD224POIKA": {
+   "titulo": "Aprende transportes en portugués jugando 🇧🇷 #shorts",
+   "visible": "private",
+   "vistas": 0,
+   "likes": 0,
+   "comentarios": 0,
+   "ultimos": []
+  },
+  "M41nW4bRr18": {
+   "titulo": "Reto de sombras: la naturaleza en portugués 👤 #shorts",
+   "visible": "private",
+   "vistas": 0,
+   "likes": 0,
+   "comentarios": 0,
+   "ultimos": []
+  },
+  "Hm0Nm6oTkf8": {
+   "titulo": "¿Sabes decir estas 5 cosas para vestir en portugués? 🇧🇷 #shorts",
+   "visible": "private",
+   "vistas": 0,
+   "likes": 0,
+   "comentarios": 0,
+   "ultimos": []
+  },
+  "1QhtcQdB4Oc": {
+   "titulo": "«Ganso» y «vaca» en portugués, ¿las sabes? 🇧🇷 #shorts",
+   "visible": "private",
+   "vistas": 0,
+   "likes": 0,
+   "comentarios": 0,
+   "ultimos": []
+  },
+  "X-OwCDtYnQM": {
+   "titulo": "¿Cómo se dice «pastel» en portugués? 🤔 #shorts",
    "visible": "private",
    "vistas": 0,
    "likes": 0,
