@@ -107,3 +107,11 @@ Libreta de palabras usadas: `quiz/estado-bot.json`.
 - ¿Sabes decir estas 5 cosas para vestir en portugués? 🇧🇷 #shorts → https://youtube.com/shorts/Hm0Nm6oTkf8 (público el 2026-12-22T03:00:00.000Z UTC)
 - «Ganso» y «vaca» en portugués, ¿las sabes? 🇧🇷 #shorts → https://youtube.com/shorts/1QhtcQdB4Oc (público el 2026-12-22T14:00:00.000Z UTC)
 - ¿Cómo se dice «pastel» en portugués? 🤔 #shorts → https://youtube.com/shorts/X-OwCDtYnQM (público el 2026-12-22T17:00:00.000Z UTC)
+
+### 2026-12-22 01:54 UTC · pedidos 6 · montados 6 · subida: programado · [run](https://github.com/hanielllorenteperez/canal-portugues/actions/runs/50946699046)
+- Solo ves la silueta… ¿lo sabes en portugués? 🇧🇷 #shorts → https://youtube.com/shorts/PF0i8d21G9U (público el 2026-12-22T20:00:00.000Z UTC)
+- Antes de que acabe el reloj: «bumerán» en portugués ⏳ #shorts → https://youtube.com/shorts/AbdKxRE_DGc (público el 2026-12-22T23:00:00.000Z UTC)
+- Antes de que acabe el reloj: «fuente» en portugués ⏳ #shorts → https://youtube.com/shorts/hQX7caBAmlE (público el 2026-12-23T01:00:00.000Z UTC)
+- ¿Sabes decir estas 5 frutas en portugués? 🇧🇷 #shorts → https://youtube.com/shorts/lXlYrnjYIEw (público el 2026-12-23T03:00:00.000Z UTC)
+- Reto de sombras: el cuerpo en portugués 👤 #shorts → https://youtube.com/shorts/ZqIjYJ3FEMQ (público el 2026-12-23T14:00:00.000Z UTC)
+- ¿Sabes decir estas 5 cosas de la naturaleza en portugués? 🇧🇷 #shorts → https://youtube.com/shorts/IuV3896GQLo (público el 2026-12-23T17:00:00.000Z UTC)
