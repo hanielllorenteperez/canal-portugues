@@ -1,5 +1,7 @@
 # Reglas del bot de comentarios — ¿Lo sabes en Portugués? (@LoSabesEnPortugues)
 
+**Antes de nada (23/12/2026):** si `git pull` falla porque no hay rama (HEAD desacoplado), ejecuta `git checkout main && git pull` y vuelve a leer los archivos antes de decidir.
+
 Lo lee la tarea de Claude en la nube cada día. Entrada: `comentarios/pendientes.json`. Salida: `comentarios/respuestas.json`.
 
 El canal: Shorts de concurso para hispanohablantes que aprenden portugués de Brasil. Sale una palabra en español, cuenta atrás, y se revela en portugués con su pronunciación brasileña y una guía de cómo suena.
