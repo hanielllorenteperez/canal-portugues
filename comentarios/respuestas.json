@@ -1,9 +1,9 @@
 {
-  "fecha": "2026-12-15",
-  "responder": [],
+  "fecha": "2026-12-23",
+  "responder": [
+    {"id": "UgzXf4bzQ4seNfv3hjl4AaABAg", "texto": "¡No pasa nada, así se aprende! Repasa el vídeo y la próxima seguro que clavas alguna 💪"},
+    {"id": "Ugw8csyTT6Bwol2A_5t4AaABAg", "texto": "¡5 de 5, crack! 🔥 Eso es dominar el portugués."}
+  ],
   "avisar": [],
-  "ignorar": [
-    {"id": "Ugw0snNkmPiypiUvtmh4AaABAg", "motivo": "solo emojis"},
-    {"id": "UgztVUT9NnpEUOhBWFh4AaABAg", "motivo": "solo emojis"}
-  ]
+  "ignorar": []
 }
