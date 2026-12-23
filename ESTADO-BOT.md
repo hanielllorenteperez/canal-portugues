@@ -115,3 +115,11 @@ Libreta de palabras usadas: `quiz/estado-bot.json`.
 - ¿Sabes decir estas 5 frutas en portugués? 🇧🇷 #shorts → https://youtube.com/shorts/lXlYrnjYIEw (público el 2026-12-23T03:00:00.000Z UTC)
 - Reto de sombras: el cuerpo en portugués 👤 #shorts → https://youtube.com/shorts/ZqIjYJ3FEMQ (público el 2026-12-23T14:00:00.000Z UTC)
 - ¿Sabes decir estas 5 cosas de la naturaleza en portugués? 🇧🇷 #shorts → https://youtube.com/shorts/IuV3896GQLo (público el 2026-12-23T17:00:00.000Z UTC)
+
+### 2026-12-23 16:07 UTC · pedidos 6 · montados 6 · subida: programado · [run](https://github.com/hanielllorenteperez/canal-portugues/actions/runs/51374219712)
+- Antes de que acabe el reloj: «leopardo» en portugués ⏳ #shorts → https://youtube.com/shorts/Z1tvyOjVzVo (público el 2026-12-23T20:00:00.000Z UTC)
+- Antes de que acabe el reloj: «gallina» en portugués ⏳ #shorts → https://youtube.com/shorts/4e6t5HV1pOM (público el 2026-12-23T23:00:00.000Z UTC)
+- Reto de sombras: la casa en portugués 👤 #shorts → https://youtube.com/shorts/ZN0_hkijHCk (público el 2026-12-24T01:00:00.000Z UTC)
+- ¿Cómo se dice «bicicleta» en portugués? 🤔 #shorts → https://youtube.com/shorts/oTbgAQtb1wE (público el 2026-12-24T03:00:00.000Z UTC)
+- Aprende ropa en portugués jugando 🇧🇷 #shorts → https://youtube.com/shorts/9LXU2rUI_FQ (público el 2026-12-24T14:00:00.000Z UTC)
+- Antes de que acabe el reloj: «gota» en portugués ⏳ #shorts → https://youtube.com/shorts/VgqUsl-aF6E (público el 2026-12-24T17:00:00.000Z UTC)
