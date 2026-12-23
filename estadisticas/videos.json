@@ -1,11 +1,11 @@
 {
- "leido": "2026-12-23T11:23:32Z",
+ "leido": "2026-12-23T19:18:33Z",
  "canal": {
   "nombre": "¿Lo Sabes en Portugués?",
   "suscriptores": 25,
   "suscriptores_ocultos": false,
-  "vistas": 19144,
-  "videos": 70
+  "vistas": 19592,
+  "videos": 72
  },
  "videos": {
   "wr2KB5sD2BU": {
@@ -369,7 +369,7 @@
   "EvC9oVuHJlE": {
    "titulo": "¿Sabrías decir «abeja» en portugués? 🇧🇷 #shorts",
    "visible": "public",
-   "vistas": 481,
+   "vistas": 483,
    "likes": 3,
    "comentarios": 0,
    "ultimos": []
@@ -563,7 +563,7 @@
   "Hm0Nm6oTkf8": {
    "titulo": "¿Sabes decir estas 5 cosas para vestir en portugués? 🇧🇷 #shorts",
    "visible": "public",
-   "vistas": 50,
+   "vistas": 51,
    "likes": 0,
    "comentarios": 0,
    "ultimos": []
@@ -571,7 +571,7 @@
   "1QhtcQdB4Oc": {
    "titulo": "«Ganso» y «vaca» en portugués, ¿las sabes? 🇧🇷 #shorts",
    "visible": "public",
-   "vistas": 846,
+   "vistas": 853,
    "likes": 2,
    "comentarios": 0,
    "ultimos": []
@@ -579,7 +579,7 @@
   "X-OwCDtYnQM": {
    "titulo": "¿Cómo se dice «pastel» en portugués? 🤔 #shorts",
    "visible": "public",
-   "vistas": 36,
+   "vistas": 37,
    "likes": 0,
    "comentarios": 0,
    "ultimos": []
@@ -587,7 +587,7 @@
   "PF0i8d21G9U": {
    "titulo": "Solo ves la silueta… ¿lo sabes en portugués? 🇧🇷 #shorts",
    "visible": "public",
-   "vistas": 114,
+   "vistas": 119,
    "likes": 2,
    "comentarios": 0,
    "ultimos": []
@@ -595,7 +595,7 @@
   "AbdKxRE_DGc": {
    "titulo": "Antes de que acabe el reloj: «bumerán» en portugués ⏳ #shorts",
    "visible": "public",
-   "vistas": 37,
+   "vistas": 41,
    "likes": 0,
    "comentarios": 0,
    "ultimos": []
@@ -603,7 +603,7 @@
   "hQX7caBAmlE": {
    "titulo": "Antes de que acabe el reloj: «fuente» en portugués ⏳ #shorts",
    "visible": "public",
-   "vistas": 22,
+   "vistas": 30,
    "likes": 0,
    "comentarios": 0,
    "ultimos": []
@@ -611,21 +611,69 @@
   "lXlYrnjYIEw": {
    "titulo": "¿Sabes decir estas 5 frutas en portugués? 🇧🇷 #shorts",
    "visible": "public",
-   "vistas": 212,
+   "vistas": 252,
    "likes": 2,
    "comentarios": 0,
    "ultimos": []
   },
   "ZqIjYJ3FEMQ": {
    "titulo": "Reto de sombras: el cuerpo en portugués 👤 #shorts",
-   "visible": "private",
-   "vistas": 0,
+   "visible": "public",
+   "vistas": 15,
    "likes": 0,
    "comentarios": 0,
    "ultimos": []
   },
   "IuV3896GQLo": {
    "titulo": "¿Sabes decir estas 5 cosas de la naturaleza en portugués? 🇧🇷 #shorts",
+   "visible": "public",
+   "vistas": 27,
+   "likes": 0,
+   "comentarios": 0,
+   "ultimos": []
+  },
+  "Z1tvyOjVzVo": {
+   "titulo": "Antes de que acabe el reloj: «leopardo» en portugués ⏳ #shorts",
+   "visible": "private",
+   "vistas": 0,
+   "likes": 0,
+   "comentarios": 0,
+   "ultimos": []
+  },
+  "4e6t5HV1pOM": {
+   "titulo": "Antes de que acabe el reloj: «gallina» en portugués ⏳ #shorts",
+   "visible": "private",
+   "vistas": 0,
+   "likes": 0,
+   "comentarios": 0,
+   "ultimos": []
+  },
+  "ZN0_hkijHCk": {
+   "titulo": "Reto de sombras: la casa en portugués 👤 #shorts",
+   "visible": "private",
+   "vistas": 0,
+   "likes": 0,
+   "comentarios": 0,
+   "ultimos": []
+  },
+  "oTbgAQtb1wE": {
+   "titulo": "¿Cómo se dice «bicicleta» en portugués? 🤔 #shorts",
+   "visible": "private",
+   "vistas": 0,
+   "likes": 0,
+   "comentarios": 0,
+   "ultimos": []
+  },
+  "9LXU2rUI_FQ": {
+   "titulo": "Aprende ropa en portugués jugando 🇧🇷 #shorts",
+   "visible": "private",
+   "vistas": 0,
+   "likes": 0,
+   "comentarios": 0,
+   "ultimos": []
+  },
+  "VgqUsl-aF6E": {
+   "titulo": "Antes de que acabe el reloj: «gota» en portugués ⏳ #shorts",
    "visible": "private",
    "vistas": 0,
    "likes": 0,
