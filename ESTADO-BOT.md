@@ -131,3 +131,11 @@ Libreta de palabras usadas: `quiz/estado-bot.json`.
 - ¿Aciertas estas 5 palabras en portugués? (la casa) 🇧🇷 #shorts → https://youtube.com/shorts/W39IafWNkig (público el 2026-12-25T03:00:00.000Z UTC)
 - Reto de sombras: el colegio en portugués 👤 #shorts → https://youtube.com/shorts/ynEpcHQCYrY (público el 2026-12-25T14:00:00.000Z UTC)
 - «Coral» y «pez» en portugués, ¿las sabes? 🇧🇷 #shorts → https://youtube.com/shorts/F-H9FXV2cJk (público el 2026-12-25T17:00:00.000Z UTC)
+
+### 2026-12-25 16:04 UTC · pedidos 6 · montados 6 · subida: programado · [run](https://github.com/hanielllorenteperez/canal-portugues/actions/runs/51809820736)
+- ¿Sabes decir estos 5 lugares en portugués? 🇧🇷 #shorts → https://youtube.com/shorts/OLSgPBVpVT8 (público el 2026-12-25T20:00:00.000Z UTC)
+- 5 palabras de transportes en portugués en 30 segundos ⏱️ #shorts → https://youtube.com/shorts/vWz1wUFamIY (público el 2026-12-25T23:00:00.000Z UTC)
+- ¿Qué es esta sombra? Dilo en portugués 🕵️ #shorts → https://youtube.com/shorts/RJqhymVIYxA (público el 2026-12-26T01:00:00.000Z UTC)
+- Antes de que acabe el reloj: «satélite» en portugués ⏳ #shorts → https://youtube.com/shorts/ad1Qk2bK4P0 (público el 2026-12-26T03:00:00.000Z UTC)
+- ¿Cómo se dice en portugués? 🤔 5 palabras, 3 segundos #shorts → https://youtube.com/shorts/-Tj8spZCpHc (público el 2026-12-26T14:00:00.000Z UTC)
+- ¿Aciertas estas 5 palabras en portugués? 🇧🇷 #shorts → https://youtube.com/shorts/j4KAjxXBKhM (público el 2026-12-26T17:00:00.000Z UTC)
