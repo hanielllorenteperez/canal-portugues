@@ -139,3 +139,11 @@ Libreta de palabras usadas: `quiz/estado-bot.json`.
 - Antes de que acabe el reloj: «satélite» en portugués ⏳ #shorts → https://youtube.com/shorts/ad1Qk2bK4P0 (público el 2026-12-26T03:00:00.000Z UTC)
 - ¿Cómo se dice en portugués? 🤔 5 palabras, 3 segundos #shorts → https://youtube.com/shorts/-Tj8spZCpHc (público el 2026-12-26T14:00:00.000Z UTC)
 - ¿Aciertas estas 5 palabras en portugués? 🇧🇷 #shorts → https://youtube.com/shorts/j4KAjxXBKhM (público el 2026-12-26T17:00:00.000Z UTC)
+
+### 2026-12-26 15:15 UTC · pedidos 6 · montados 6 · subida: programado · [run](https://github.com/hanielllorenteperez/canal-portugues/actions/runs/51964658062)
+- Reto de sombras: mezcla en portugués 👤 #shorts → https://youtube.com/shorts/V0Wu40h__rc (público el 2026-12-26T20:00:00.000Z UTC)
+- Mezcla de palabras en portugués: ¿cuántas sabes? 🧠 #shorts → https://youtube.com/shorts/2GKHUIVy7Y4 (público el 2026-12-26T23:00:00.000Z UTC)
+- «Vaqueros», «brújula» y 3 más en portugués 🇧🇷 #shorts → https://youtube.com/shorts/o5NuYHfibIA (público el 2026-12-27T01:00:00.000Z UTC)
+- «Huevo», «teclado» y 3 más en portugués 🇧🇷 #shorts → https://youtube.com/shorts/uAL1mPzK22E (público el 2026-12-27T03:00:00.000Z UTC)
+- Adivina la sombra y dilo en portugués 🇧🇷 #shorts → https://youtube.com/shorts/u9EvDpUQjIk (público el 2026-12-27T14:00:00.000Z UTC)
+- «Saxofón», «luna» y 3 más en portugués 🇧🇷 #shorts → https://youtube.com/shorts/GqYEcYGKhZw (público el 2026-12-27T17:00:00.000Z UTC)
