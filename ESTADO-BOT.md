@@ -147,3 +147,11 @@ Libreta de palabras usadas: `quiz/estado-bot.json`.
 - «Huevo», «teclado» y 3 más en portugués 🇧🇷 #shorts → https://youtube.com/shorts/uAL1mPzK22E (público el 2026-12-27T03:00:00.000Z UTC)
 - Adivina la sombra y dilo en portugués 🇧🇷 #shorts → https://youtube.com/shorts/u9EvDpUQjIk (público el 2026-12-27T14:00:00.000Z UTC)
 - «Saxofón», «luna» y 3 más en portugués 🇧🇷 #shorts → https://youtube.com/shorts/GqYEcYGKhZw (público el 2026-12-27T17:00:00.000Z UTC)
+
+### 2026-12-27 15:46 UTC · pedidos 6 · montados 6 · subida: programado · [run](https://github.com/hanielllorenteperez/canal-portugues/actions/runs/52130128413)
+- ¿Sabrías decir «oso» en portugués? 🇧🇷 #shorts → https://youtube.com/shorts/K-xIB-1FIEY (público el 2026-12-27T20:00:00.000Z UTC)
+- Mini clase de portugués: tecnología 📚 #shorts → https://youtube.com/shorts/htlBNQBV7xI (público el 2026-12-27T23:00:00.000Z UTC)
+- Reto de sombras: la granja en portugués 👤 #shorts → https://youtube.com/shorts/wquWNDl3jcQ (público el 2026-12-28T01:00:00.000Z UTC)
+- ¿Sabrías decir «sombrilla» en portugués? 🇧🇷 #shorts → https://youtube.com/shorts/o3tn0CzZgEg (público el 2026-12-28T03:00:00.000Z UTC)
+- ¿Sabes decir estos 5 medios de transporte en portugués? 🇧🇷 #shorts → https://youtube.com/shorts/bGS1EQxvrPo (público el 2026-12-28T14:00:00.000Z UTC)
+- ¿Sabrías decir «sombrero de copa» en portugués? 🇧🇷 #shorts → https://youtube.com/shorts/QOPseGInf4M (público el 2026-12-28T17:00:00.000Z UTC)
