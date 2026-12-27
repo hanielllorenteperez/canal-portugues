@@ -1,11 +1,11 @@
 {
- "leido": "2026-12-27T14:27:24Z",
+ "leido": "2026-12-27T20:00:33Z",
  "canal": {
   "nombre": "¿Lo Sabes en Portugués?",
   "suscriptores": 28,
   "suscriptores_ocultos": false,
-  "vistas": 20964,
-  "videos": 95
+  "vistas": 21023,
+  "videos": 97
  },
  "videos": {
   "wr2KB5sD2BU": {
@@ -67,7 +67,7 @@
   "8SN-kE9HEGw": {
    "titulo": "¿Sabes decir estas 5 cosas del médico en portugués? 🇧🇷 #shorts",
    "visible": "public",
-   "vistas": 18,
+   "vistas": 19,
    "likes": 0,
    "comentarios": 0,
    "ultimos": []
@@ -99,7 +99,7 @@
   "cwb3TwAAVsY": {
    "titulo": "¿Cómo se dice «cubo» en portugués? 🤔 Quiz de la casa #shorts",
    "visible": "public",
-   "vistas": 5,
+   "vistas": 7,
    "likes": 0,
    "comentarios": 0,
    "ultimos": []
@@ -107,7 +107,7 @@
   "TypAuAF_p6E": {
    "titulo": "¿Sabes decir estos 5 animales salvajes en portugués? 🇧🇷 #shorts",
    "visible": "public",
-   "vistas": 11,
+   "vistas": 12,
    "likes": 2,
    "comentarios": 0,
    "ultimos": []
@@ -345,7 +345,7 @@
   "Q-kDafOfgrU": {
    "titulo": "Mini clase de portugués: animales salvajes 📚 #shorts",
    "visible": "public",
-   "vistas": 430,
+   "vistas": 431,
    "likes": 5,
    "comentarios": 0,
    "ultimos": []
@@ -425,7 +425,7 @@
   "jMU_8tHqd-Q": {
    "titulo": "«Flauta» y «auriculares» en portugués, ¿las sabes? 🇧🇷 #shorts",
    "visible": "public",
-   "vistas": 73,
+   "vistas": 74,
    "likes": 0,
    "comentarios": 0,
    "ultimos": []
@@ -723,7 +723,7 @@
   "F-H9FXV2cJk": {
    "titulo": "«Coral» y «pez» en portugués, ¿las sabes? 🇧🇷 #shorts",
    "visible": "public",
-   "vistas": 41,
+   "vistas": 40,
    "likes": 0,
    "comentarios": 0,
    "ultimos": []
@@ -763,7 +763,7 @@
   "-Tj8spZCpHc": {
    "titulo": "¿Cómo se dice en portugués? 🤔 5 palabras, 3 segundos #shorts",
    "visible": "public",
-   "vistas": 52,
+   "vistas": 59,
    "likes": 1,
    "comentarios": 0,
    "ultimos": []
@@ -771,7 +771,7 @@
   "j4KAjxXBKhM": {
    "titulo": "¿Aciertas estas 5 palabras en portugués? 🇧🇷 #shorts",
    "visible": "public",
-   "vistas": 68,
+   "vistas": 69,
    "likes": 0,
    "comentarios": 0,
    "ultimos": []
@@ -779,7 +779,7 @@
   "V0Wu40h__rc": {
    "titulo": "Reto de sombras: mezcla en portugués 👤 #shorts",
    "visible": "public",
-   "vistas": 66,
+   "vistas": 67,
    "likes": 1,
    "comentarios": 0,
    "ultimos": []
@@ -795,7 +795,7 @@
   "o5NuYHfibIA": {
    "titulo": "«Vaqueros», «brújula» y 3 más en portugués 🇧🇷 #shorts",
    "visible": "public",
-   "vistas": 33,
+   "vistas": 37,
    "likes": 0,
    "comentarios": 0,
    "ultimos": []
@@ -803,7 +803,7 @@
   "uAL1mPzK22E": {
    "titulo": "«Huevo», «teclado» y 3 más en portugués 🇧🇷 #shorts",
    "visible": "public",
-   "vistas": 46,
+   "vistas": 51,
    "likes": 1,
    "comentarios": 0,
    "ultimos": []
@@ -811,13 +811,61 @@
   "u9EvDpUQjIk": {
    "titulo": "Adivina la sombra y dilo en portugués 🇧🇷 #shorts",
    "visible": "public",
-   "vistas": 0,
+   "vistas": 4,
    "likes": 0,
    "comentarios": 0,
    "ultimos": []
   },
   "GqYEcYGKhZw": {
    "titulo": "«Saxofón», «luna» y 3 más en portugués 🇧🇷 #shorts",
+   "visible": "public",
+   "vistas": 1,
+   "likes": 0,
+   "comentarios": 0,
+   "ultimos": []
+  },
+  "K-xIB-1FIEY": {
+   "titulo": "¿Sabrías decir «oso» en portugués? 🇧🇷 #shorts",
+   "visible": "public",
+   "vistas": 0,
+   "likes": 0,
+   "comentarios": 0,
+   "ultimos": []
+  },
+  "htlBNQBV7xI": {
+   "titulo": "Mini clase de portugués: tecnología 📚 #shorts",
+   "visible": "private",
+   "vistas": 0,
+   "likes": 0,
+   "comentarios": 0,
+   "ultimos": []
+  },
+  "wquWNDl3jcQ": {
+   "titulo": "Reto de sombras: la granja en portugués 👤 #shorts",
+   "visible": "private",
+   "vistas": 0,
+   "likes": 0,
+   "comentarios": 0,
+   "ultimos": []
+  },
+  "o3tn0CzZgEg": {
+   "titulo": "¿Sabrías decir «sombrilla» en portugués? 🇧🇷 #shorts",
+   "visible": "private",
+   "vistas": 0,
+   "likes": 0,
+   "comentarios": 0,
+   "ultimos": []
+  },
+  "bGS1EQxvrPo": {
+   "titulo": "¿Sabes decir estos 5 medios de transporte en portugués? 🇧🇷 #shorts",
+   "visible": "private",
+   "vistas": 0,
+   "likes": 0,
+   "comentarios": 0,
+   "ultimos": []
+  },
+  "QOPseGInf4M": {
+   "titulo": "¿Sabrías decir «sombrero de copa» en portugués? 🇧🇷 #shorts",
    "visible": "private",
    "vistas": 0,
    "likes": 0,
