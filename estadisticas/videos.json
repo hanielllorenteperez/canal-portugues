@@ -1,11 +1,11 @@
 {
- "leido": "2026-12-27T13:58:54Z",
+ "leido": "2026-12-27T14:27:24Z",
  "canal": {
   "nombre": "¿Lo Sabes en Portugués?",
   "suscriptores": 28,
   "suscriptores_ocultos": false,
   "vistas": 20964,
-  "videos": 94
+  "videos": 95
  },
  "videos": {
   "wr2KB5sD2BU": {
@@ -787,7 +787,7 @@
   "2GKHUIVy7Y4": {
    "titulo": "Mezcla de palabras en portugués: ¿cuántas sabes? 🧠 #shorts",
    "visible": "public",
-   "vistas": 40,
+   "vistas": 41,
    "likes": 0,
    "comentarios": 0,
    "ultimos": []
@@ -810,7 +810,7 @@
   },
   "u9EvDpUQjIk": {
    "titulo": "Adivina la sombra y dilo en portugués 🇧🇷 #shorts",
-   "visible": "private",
+   "visible": "public",
    "vistas": 0,
    "likes": 0,
    "comentarios": 0,
