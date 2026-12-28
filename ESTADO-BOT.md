@@ -155,3 +155,11 @@ Libreta de palabras usadas: `quiz/estado-bot.json`.
 - ¿Sabrías decir «sombrilla» en portugués? 🇧🇷 #shorts → https://youtube.com/shorts/o3tn0CzZgEg (público el 2026-12-28T03:00:00.000Z UTC)
 - ¿Sabes decir estos 5 medios de transporte en portugués? 🇧🇷 #shorts → https://youtube.com/shorts/bGS1EQxvrPo (público el 2026-12-28T14:00:00.000Z UTC)
 - ¿Sabrías decir «sombrero de copa» en portugués? 🇧🇷 #shorts → https://youtube.com/shorts/QOPseGInf4M (público el 2026-12-28T17:00:00.000Z UTC)
+
+### 2026-12-28 19:33 UTC · pedidos 6 · montados 6 · subida: programado · [run](https://github.com/hanielllorenteperez/canal-portugues/actions/runs/52366234337)
+- Reto de sombras: frutas en portugués 👤 #shorts → https://youtube.com/shorts/YDrLjxog3d8 (público el 2026-12-28T20:00:00.000Z UTC)
+- Quiz de portugués: bichos 🇧🇷 ¿Aciertas las 5? #shorts → https://youtube.com/shorts/qCfdykQezcI (público el 2026-12-28T23:00:00.000Z UTC)
+- Aprende comida en portugués jugando 🇧🇷 #shorts → https://youtube.com/shorts/SElb4pLH9gI (público el 2026-12-29T01:00:00.000Z UTC)
+- ¿Cómo se dice «tubo de ensayo» en portugués? 🤔 #shorts → https://youtube.com/shorts/dYymzLqwHco (público el 2026-12-29T03:00:00.000Z UTC)
+- Solo ves la silueta… ¿lo sabes en portugués? 🇧🇷 #shorts → https://youtube.com/shorts/JPI8NAxWv8U (público el 2026-12-29T14:00:00.000Z UTC)
+- Aprende deportes en portugués jugando 🇧🇷 #shorts → https://youtube.com/shorts/06d6f4GnT5g (público el 2026-12-29T17:00:00.000Z UTC)
