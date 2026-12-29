@@ -1,11 +1,11 @@
 {
- "leido": "2026-12-29T08:13:16Z",
+ "leido": "2026-12-29T17:32:35Z",
  "canal": {
   "nombre": "¿Lo Sabes en Portugués?",
   "suscriptores": 28,
   "suscriptores_ocultos": false,
-  "vistas": 21482,
-  "videos": 106
+  "vistas": 21811,
+  "videos": 108
  },
  "videos": {
   "wr2KB5sD2BU": {
@@ -123,7 +123,7 @@
   "S_J2BfBzDOk": {
    "titulo": "¿Aciertas estas 5 palabras en portugués de Brasil? (herramientas) 🇧🇷 #shorts",
    "visible": "public",
-   "vistas": 3,
+   "vistas": 2,
    "likes": 1,
    "comentarios": 0,
    "ultimos": []
@@ -181,7 +181,7 @@
   "TsNVBJ8rAho": {
    "titulo": "¿Sabrías decir «pergamino» en portugués? 🇧🇷 #shorts",
    "visible": "public",
-   "vistas": 443,
+   "vistas": 444,
    "likes": 2,
    "comentarios": 1,
    "ultimos": [
@@ -215,7 +215,7 @@
   "mIyjT6pC1kU": {
    "titulo": "Adivina la sombra y dilo en portugués 🇧🇷 #shorts",
    "visible": "public",
-   "vistas": 923,
+   "vistas": 924,
    "likes": 9,
    "comentarios": 0,
    "ultimos": []
@@ -239,7 +239,7 @@
   "HeGgFrzQoFM": {
    "titulo": "¿Sabrías decir «pavo real» en portugués? 🇧🇷 #shorts",
    "visible": "public",
-   "vistas": 1104,
+   "vistas": 1105,
    "likes": 12,
    "comentarios": 0,
    "ultimos": []
@@ -327,7 +327,7 @@
   "u9kcbbDYTsc": {
    "titulo": "Antes de que acabe el reloj: «mochila» en portugués ⏳ #shorts",
    "visible": "public",
-   "vistas": 1008,
+   "vistas": 1009,
    "likes": 8,
    "comentarios": 2,
    "ultimos": [
@@ -345,7 +345,7 @@
   "Q-kDafOfgrU": {
    "titulo": "Mini clase de portugués: animales salvajes 📚 #shorts",
    "visible": "public",
-   "vistas": 434,
+   "vistas": 435,
    "likes": 5,
    "comentarios": 0,
    "ultimos": []
@@ -579,7 +579,7 @@
   "X-OwCDtYnQM": {
    "titulo": "¿Cómo se dice «pastel» en portugués? 🤔 #shorts",
    "visible": "public",
-   "vistas": 50,
+   "vistas": 54,
    "likes": 0,
    "comentarios": 0,
    "ultimos": []
@@ -835,7 +835,7 @@
   "htlBNQBV7xI": {
    "titulo": "Mini clase de portugués: tecnología 📚 #shorts",
    "visible": "public",
-   "vistas": 13,
+   "vistas": 15,
    "likes": 0,
    "comentarios": 0,
    "ultimos": []
@@ -851,7 +851,7 @@
   "o3tn0CzZgEg": {
    "titulo": "¿Sabrías decir «sombrilla» en portugués? 🇧🇷 #shorts",
    "visible": "public",
-   "vistas": 40,
+   "vistas": 46,
    "likes": 1,
    "comentarios": 0,
    "ultimos": []
@@ -867,7 +867,7 @@
   "QOPseGInf4M": {
    "titulo": "¿Sabrías decir «sombrero de copa» en portugués? 🇧🇷 #shorts",
    "visible": "public",
-   "vistas": 31,
+   "vistas": 29,
    "likes": 1,
    "comentarios": 0,
    "ultimos": []
@@ -875,7 +875,7 @@
   "YDrLjxog3d8": {
    "titulo": "Reto de sombras: frutas en portugués 👤 #shorts",
    "visible": "public",
-   "vistas": 91,
+   "vistas": 99,
    "likes": 1,
    "comentarios": 0,
    "ultimos": []
@@ -883,7 +883,7 @@
   "qCfdykQezcI": {
    "titulo": "Quiz de portugués: bichos 🇧🇷 ¿Aciertas las 5? #shorts",
    "visible": "public",
-   "vistas": 158,
+   "vistas": 160,
    "likes": 2,
    "comentarios": 0,
    "ultimos": []
@@ -891,8 +891,8 @@
   "SElb4pLH9gI": {
    "titulo": "Aprende comida en portugués jugando 🇧🇷 #shorts",
    "visible": "public",
-   "vistas": 6,
-   "likes": 0,
+   "vistas": 11,
+   "likes": 1,
    "comentarios": 0,
    "ultimos": []
   },
@@ -906,15 +906,15 @@
   },
   "JPI8NAxWv8U": {
    "titulo": "Solo ves la silueta… ¿lo sabes en portugués? 🇧🇷 #shorts",
-   "visible": "private",
-   "vistas": 0,
+   "visible": "public",
+   "vistas": 54,
    "likes": 0,
    "comentarios": 0,
    "ultimos": []
   },
   "06d6f4GnT5g": {
    "titulo": "Aprende deportes en portugués jugando 🇧🇷 #shorts",
-   "visible": "private",
+   "visible": "public",
    "vistas": 0,
    "likes": 0,
    "comentarios": 0,
