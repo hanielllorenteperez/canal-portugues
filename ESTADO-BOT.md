@@ -171,3 +171,11 @@ Libreta de palabras usadas: `quiz/estado-bot.json`.
 - ¿Sabes decir estas 5 cosas del colegio en portugués? 🇧🇷 #shorts → https://youtube.com/shorts/d7pBhE97wi8 (público el 2026-12-30T03:00:00.000Z UTC)
 - ¿Sabrías decir «ajedrez» en portugués? 🇧🇷 #shorts → https://youtube.com/shorts/rsHzhUr06kQ (público el 2026-12-30T14:00:00.000Z UTC)
 - Antes de que acabe el reloj: «extintor» en portugués ⏳ #shorts → https://youtube.com/shorts/XvoixZDYtho (público el 2026-12-30T17:00:00.000Z UTC)
+
+### 2026-12-30 01:11 UTC · pedidos 6 · montados 6 · subida: programado · [run](https://github.com/hanielllorenteperez/canal-portugues/actions/runs/52649351205)
+- Reto de sombras: comida en portugués 👤 #shorts → https://youtube.com/shorts/NhofFiPyBaw (público el 2026-12-30T20:00:00.000Z UTC)
+- ¿Cómo se dice «arándanos» en portugués? 🤔 #shorts → https://youtube.com/shorts/33rAc5bJzDw (público el 2026-12-30T23:00:00.000Z UTC)
+- Quiz de portugués: verduras 🇧🇷 ¿Aciertas las 5? #shorts → https://youtube.com/shorts/VAgUjGcvgj0 (público el 2026-12-31T01:00:00.000Z UTC)
+- ¿Cómo se dice «fuego» en portugués? 🤔 #shorts → https://youtube.com/shorts/Pgh2yrXvGsk (público el 2026-12-31T03:00:00.000Z UTC)
+- Solo ves la silueta… ¿lo sabes en portugués? 🇧🇷 #shorts → https://youtube.com/shorts/UhNDaNzQgZU (público el 2026-12-31T14:00:00.000Z UTC)
+- Mini clase de portugués: la casa 📚 #shorts → https://youtube.com/shorts/Hvg5XmOpg2Q (público el 2026-12-31T17:00:00.000Z UTC)
