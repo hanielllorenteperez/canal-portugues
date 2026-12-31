@@ -179,3 +179,11 @@ Libreta de palabras usadas: `quiz/estado-bot.json`.
 - ¿Cómo se dice «fuego» en portugués? 🤔 #shorts → https://youtube.com/shorts/Pgh2yrXvGsk (público el 2026-12-31T03:00:00.000Z UTC)
 - Solo ves la silueta… ¿lo sabes en portugués? 🇧🇷 #shorts → https://youtube.com/shorts/UhNDaNzQgZU (público el 2026-12-31T14:00:00.000Z UTC)
 - Mini clase de portugués: la casa 📚 #shorts → https://youtube.com/shorts/Hvg5XmOpg2Q (público el 2026-12-31T17:00:00.000Z UTC)
+
+### 2026-12-31 00:49 UTC · pedidos 6 · montados 6 · subida: programado · [run](https://github.com/hanielllorenteperez/canal-portugues/actions/runs/52871086573)
+- ¿Cómo se dice «cadena» en portugués? 🤔 #shorts → https://youtube.com/shorts/k8s8EGFbBgw (público el 2026-12-31T20:00:00.000Z UTC)
+- ¿Aciertas estas 5 palabras en portugués? (transportes) 🇧🇷 #shorts → https://youtube.com/shorts/54adi1nDeH4 (público el 2026-12-31T23:00:00.000Z UTC)
+- Solo ves la silueta… ¿lo sabes en portugués? 🇧🇷 #shorts → https://youtube.com/shorts/kkpm85n_1a4 (público el 2027-01-01T01:00:00.000Z UTC)
+- Quiz de portugués: el colegio 🇧🇷 ¿Aciertas las 5? #shorts → https://youtube.com/shorts/txqOr5m1MmE (público el 2027-01-01T03:00:00.000Z UTC)
+- Mini clase de portugués: frutas 📚 #shorts → https://youtube.com/shorts/OI03DFRv348 (público el 2027-01-01T14:00:00.000Z UTC)
+- «Cubiertos» y «lata» en portugués, ¿las sabes? 🇧🇷 #shorts → https://youtube.com/shorts/L0uT1vsP6LM (público el 2027-01-01T17:00:00.000Z UTC)
