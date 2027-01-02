@@ -1,11 +1,11 @@
 {
- "leido": "2027-01-01T18:07:28Z",
+ "leido": "2027-01-02T00:11:31Z",
  "canal": {
   "nombre": "¿Lo Sabes en Portugués?",
   "suscriptores": 31,
   "suscriptores_ocultos": false,
   "vistas": 22666,
-  "videos": 126
+  "videos": 128
  },
  "videos": {
   "wr2KB5sD2BU": {
@@ -287,7 +287,7 @@
   "LmSIUiayHcc": {
    "titulo": "«Mando» y «dado» en portugués, ¿las sabes? 🇧🇷 #shorts",
    "visible": "public",
-   "vistas": 28,
+   "vistas": 29,
    "likes": 1,
    "comentarios": 0,
    "ultimos": []
@@ -353,7 +353,7 @@
   "DwRrfdWQKnI": {
    "titulo": "Reto de sombras: juegos y fiestas en portugués 👤 #shorts",
    "visible": "public",
-   "vistas": 682,
+   "vistas": 683,
    "likes": 4,
    "comentarios": 0,
    "ultimos": []
@@ -369,7 +369,7 @@
   "EvC9oVuHJlE": {
    "titulo": "¿Sabrías decir «abeja» en portugués? 🇧🇷 #shorts",
    "visible": "public",
-   "vistas": 488,
+   "vistas": 490,
    "likes": 3,
    "comentarios": 0,
    "ultimos": []
@@ -401,7 +401,7 @@
   "xGhCtXheuIw": {
    "titulo": "«Bola de cristal» y «fuegos artificiales» en portugués, ¿las sabes? 🇧🇷 #shorts",
    "visible": "public",
-   "vistas": 56,
+   "vistas": 58,
    "likes": 0,
    "comentarios": 0,
    "ultimos": []
@@ -499,7 +499,7 @@
   "jJUYbY9XrLw": {
    "titulo": "¿Aciertas estas 5 palabras en portugués? (frutas) 🇧🇷 #shorts",
    "visible": "public",
-   "vistas": 142,
+   "vistas": 144,
    "likes": 0,
    "comentarios": 0,
    "ultimos": []
@@ -603,7 +603,7 @@
   "hQX7caBAmlE": {
    "titulo": "Antes de que acabe el reloj: «fuente» en portugués ⏳ #shorts",
    "visible": "public",
-   "vistas": 38,
+   "vistas": 40,
    "likes": 0,
    "comentarios": 0,
    "ultimos": []
@@ -819,7 +819,7 @@
   "GqYEcYGKhZw": {
    "titulo": "«Saxofón», «luna» y 3 más en portugués 🇧🇷 #shorts",
    "visible": "public",
-   "vistas": 29,
+   "vistas": 30,
    "likes": 0,
    "comentarios": 0,
    "ultimos": []
@@ -891,7 +891,7 @@
   "SElb4pLH9gI": {
    "titulo": "Aprende comida en portugués jugando 🇧🇷 #shorts",
    "visible": "public",
-   "vistas": 45,
+   "vistas": 46,
    "likes": 1,
    "comentarios": 0,
    "ultimos": []
@@ -923,7 +923,7 @@
   "4Rtft5gJKhE": {
    "titulo": "¿Sabes decir estas 5 cosas de tecnología en portugués? 🇧🇷 #shorts",
    "visible": "public",
-   "vistas": 29,
+   "vistas": 28,
    "likes": 1,
    "comentarios": 0,
    "ultimos": []
@@ -995,7 +995,7 @@
   "Pgh2yrXvGsk": {
    "titulo": "¿Cómo se dice «fuego» en portugués? 🤔 #shorts",
    "visible": "public",
-   "vistas": 97,
+   "vistas": 98,
    "likes": 1,
    "comentarios": 0,
    "ultimos": []
@@ -1019,7 +1019,7 @@
   "k8s8EGFbBgw": {
    "titulo": "¿Cómo se dice «cadena» en portugués? 🤔 #shorts",
    "visible": "public",
-   "vistas": 146,
+   "vistas": 150,
    "likes": 0,
    "comentarios": 0,
    "ultimos": []
@@ -1027,7 +1027,7 @@
   "54adi1nDeH4": {
    "titulo": "¿Aciertas estas 5 palabras en portugués? (transportes) 🇧🇷 #shorts",
    "visible": "public",
-   "vistas": 12,
+   "vistas": 14,
    "likes": 0,
    "comentarios": 0,
    "ultimos": []
@@ -1043,7 +1043,7 @@
   "txqOr5m1MmE": {
    "titulo": "Quiz de portugués: el colegio 🇧🇷 ¿Aciertas las 5? #shorts",
    "visible": "public",
-   "vistas": 5,
+   "vistas": 6,
    "likes": 0,
    "comentarios": 0,
    "ultimos": []
@@ -1059,23 +1059,23 @@
   "L0uT1vsP6LM": {
    "titulo": "«Cubiertos» y «lata» en portugués, ¿las sabes? 🇧🇷 #shorts",
    "visible": "public",
-   "vistas": 4,
-   "likes": 0,
+   "vistas": 28,
+   "likes": 1,
    "comentarios": 0,
    "ultimos": []
   },
   "khSV2i2uuOM": {
    "titulo": "Solo ves la silueta… ¿lo sabes en portugués? 🇧🇷 #shorts",
-   "visible": "private",
-   "vistas": 0,
+   "visible": "public",
+   "vistas": 23,
    "likes": 0,
    "comentarios": 0,
    "ultimos": []
   },
   "zTDeYdrH_BM": {
    "titulo": "Mini clase de portugués: ropa 📚 #shorts",
-   "visible": "private",
-   "vistas": 0,
+   "visible": "public",
+   "vistas": 13,
    "likes": 0,
    "comentarios": 0,
    "ultimos": []
