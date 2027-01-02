@@ -195,3 +195,11 @@ Libreta de palabras usadas: `quiz/estado-bot.json`.
 - Vocabulario de animales salvajes: ¿cuánto portugués sabes? 🧠 #shorts → https://youtube.com/shorts/Dd13mVp-We8 (público el 2027-01-02T03:00:00.000Z UTC)
 - Reto de sombras: deportes en portugués 👤 #shorts → https://youtube.com/shorts/zViASf6p40k (público el 2027-01-02T14:00:00.000Z UTC)
 - ¿Cómo se dice «confeti» en portugués? 🤔 #shorts → https://youtube.com/shorts/BaWZ60y94Lo (público el 2027-01-02T17:00:00.000Z UTC)
+
+### 2027-01-02 01:04 UTC · pedidos 6 · montados 6 · subida: programado · [run](https://github.com/hanielllorenteperez/canal-portugues/actions/runs/53225332645)
+- Aprende el cuerpo en portugués jugando 🇧🇷 #shorts → https://youtube.com/shorts/ua7oMNmH-mc (público el 2027-01-02T20:00:00.000Z UTC)
+- Vocabulario de ropa: ¿cuánto portugués sabes? 🧠 #shorts → https://youtube.com/shorts/5fkLDBHOAb4 (público el 2027-01-02T23:00:00.000Z UTC)
+- Reto de sombras: música en portugués 👤 #shorts → https://youtube.com/shorts/2HYEqfOejEw (público el 2027-01-03T01:00:00.000Z UTC)
+- ¿Sabrías decir «pez» en portugués? 🇧🇷 #shorts → https://youtube.com/shorts/ur2nYsrbPcI (público el 2027-01-03T03:00:00.000Z UTC)
+- Vocabulario de deportes: ¿cuánto portugués sabes? 🧠 #shorts → https://youtube.com/shorts/QrA_RJEep_0 (público el 2027-01-03T14:00:00.000Z UTC)
+- Mini clase de portugués: lugares 📚 #shorts → https://youtube.com/shorts/3BKyNWOBQcM (público el 2027-01-03T17:00:00.000Z UTC)
